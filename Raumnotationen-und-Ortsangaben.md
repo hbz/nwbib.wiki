@@ -15,7 +15,7 @@ Eine andere Ursache für doppelte Eintragungen im PNN-Index ist die GND-Regel, d
 
 **Mögliche Darstellungsweise:**
 
-
+[Bild folgt]
 
 Die leeren Kreissymbole vor den Namen deuten eine geöffnete Systemstelle an, die gefüllten Kreissymbole deuten eine geschlossene Systemstelle an (wie die Plus- und Minuszeichen bei der Sachsystematik). Beim Ort „Bocholt“ ist die Raumsystematik bis zur Ortsteil-Ebene geöffnet dargestellt (farblich hellrot unterlegt, damit es schneller zu findet ist; diese Farbe sollte aber in der tatsächlichen Raumsystematik nicht vorkommen). Rechts neben den Raumnotationen wäre eine differenzierte Anzeige der Anzahl an verknüpfen Titeln für die gesamte Gemeinde, aber auch für den Hauptort und die einzelnen Ortsteile wünschenswert.
 
@@ -25,11 +25,9 @@ Um die Recherche mit Hilfe einer Karte zu ermöglichen, wurden die geographische
 
 Bei gleichlautenden Ortsnamen ist die Ermittlung der richtigen Koordinaten schwierig und manchmal fehlerhaft. Bei falschen oder fehlenden Zuordnungen sind die betreffenden Titel natürlich nicht in der Treffermenge der angeklickten Gemeinde enthalten. Hier einige Beispiele:
 
-1. Der Titel „Radrennbahn auf dem Gelände der heutigen St. Ludgeruskirche in Spork“ (EJA 2011) thematisiert einen Ortsteil von Bocholt (700n 99 ; Spork <Bocholt, Borken, Borken>), enthält aber die Koordinaten von „Spork-Eichholz“, einem Ortsteil von Detmold.
-
-2. Der Titel „Die Glocken der Kirche zu Heiden und ihre Restaurierung (EJA 2006) bezieht sich auf Heiden <Lage, Kreis  Lippe>, enthält aber die Koordinaten von Heiden <Kreis Borken>
-
-3. Der Titel „Vom Nutzen der historischen Demographie für die Kriminalitätsgeschichte“ (EJA 2001) bezieht sich ebenfalls auf Heiden <Lage, Kreis Lippe>,  enthält aber keine Koordinaten.
+1. Der Titel [„Radrennbahn auf dem Gelände der heutigen St. Ludgeruskirche in Spork“](http://nwbib.de/HT016765970) (EJA 2011) thematisiert einen Ortsteil von Bocholt (700n 99 ; Spork <Bocholt, Borken, Borken>), enthält aber die Koordinaten von „Spork-Eichholz“, einem Ortsteil von Detmold.
+2. Der Titel [„Die Glocken der Kirche zu Heiden und ihre Restaurierung"](http://nwbib.de/HT015240228) (EJA 2006) bezieht sich auf Heiden <Lage, Kreis  Lippe>, enthält aber die Koordinaten von Heiden <Kreis Borken>
+3. Der Titel [„Vom Nutzen der historischen Demographie für die Kriminalitätsgeschichte“](http://nwbib.de/HT013078236) (EJA 2001) bezieht sich ebenfalls auf Heiden <Lage, Kreis Lippe>,  enthält aber keine Koordinaten.
 
 ### Probleme
 
@@ -37,37 +35,22 @@ Bei gleichlautenden Ortsnamen ist die Ermittlung der richtigen Koordinaten schwi
 
 Allerdings gibt es in Wikidata Data auch Einträge ohne Koordinaten. Hier einige Beispiele: 
 
-1. Dortmund-Aplerbeck ohne Koordinaten: https://www.wikidata.org/wiki/Q17517432
-
-Aplerbeck mit Koordinaten: https://www.wikidata.org/wiki/Q319807
-
-2. Köln-Porz ohne Koordinaten: https://www.wikidata.org/wiki/Q21177602
-
-Porz mit Koordinaten: https://www.wikidata.org/wiki/Q458242
+1. Dortmund-Aplerbeck ohne Koordinaten: https://www.wikidata.org/wiki/Q17517432 Aplerbeck mit Koordinaten: https://www.wikidata.org/wiki/Q319807
+2. Köln-Porz ohne Koordinaten: https://www.wikidata.org/wiki/Q21177602 Porz mit Koordinaten: https://www.wikidata.org/wiki/Q458242
 
 **Lookup von Hauptort-Ortsteil gibt kein Ergebnis** 
 
 Generell scheint die Angabe der Hauptort-Ortsteil-Struktur für die Zuordnung von Koordinaten aus Wikidata ungünstig zu sein, denn Titel mit Ortsangaben in dieser Struktur enthalten kein Feld „Spatial“ und keine Koordinaten. Der vorangestellte Hauptort verhindert offensichtlich, dass ein Datensatz in Wikidata gefunden wird. Hier einige Beispiel-Titel: 
 
-1.       HT013414864: 700n 99; Isingdorf enthält Koordinaten
-
-HT017289271: 700n 99; Werther-Isingdorf enthält keine Koordinaten
-
-2.       BT000029271: 700n 99; Hiltrup enthält Koordinaten
-
-HT018648792: 700n 99; Münster-Hiltrup enthält keine Koordinaten
-
-3.       BT000174063: 700n 99; Aplerbeck enthält Koordinaten
-
-HT012950482: 700n 99; Dortmund-Aplerbeck enthält keine Koordinaten
+1. [HT013414864](https://nwbib.de/HT013414864): 700n 99; Isingdorf enthält Koordinaten [HT017289271](https://nwbib.de/HT017289271): 700n 99; Werther-Isingdorf enthält keine Koordinaten
+2. [BT000029271](https://nwbib.de/BT000029271): 700n 99; Hiltrup enthält Koordinaten [HT018648792](https://nwbib.de/HT018648792): 700n 99; Münster-Hiltrup enthält keine Koordinaten
+3. [BT000174063](https://nwbib.de/BT000174063): 700n 99; Aplerbeck enthält Koordinaten [HT012950482](https://nwbib.de/BT000174063): 700n 99; Dortmund-Aplerbeck enthält keine Koordinaten
 
 Die meisten Ortsteile stehen in Wikidata unter der selbständigen Namensform. Hier einige Beispiele:
 
-1.       Münster-Hiltrup: kein Treffer in Wikidata, nur Eintrag unter Hiltrup
-
-2.       Hamminkeln-Dingden: kein Treffer in Wikidata, nur Eintrag unter Dingden
-
-3.       Gütersloh-Isselhorst: kein Treffer in Wikidata, nur Eintrag unter Isselhorst
+1. Münster-Hiltrup: kein Treffer in Wikidata, nur Eintrag unter Hiltrup
+2. Hamminkeln-Dingden: kein Treffer in Wikidata, nur Eintrag unter Dingden
+3. Gütersloh-Isselhorst: kein Treffer in Wikidata, nur Eintrag unter Isselhorst
 
 ## Mögliche Vorgehensweisen
 
@@ -75,13 +58,10 @@ Die meisten Ortsteile stehen in Wikidata unter der selbständigen Namensform. Hi
 
 Die geographischen Koordinaten in den Titelaufnahmen könnten durch eine Rückumwandlung genutzt werden um Titel zu Ortsteilen zusammenzuführen. Hier einige Beispiele:
 
-1. Der Titel „Barlo im Ersten Weltkrieg“ (EJA 2014) enthält im Feld 700n 99 ; Barlo
+1. Der Titel [„Barlo im Ersten Weltkrieg“](http://nwbib.de/HT018702431) (EJA 2014) enthält im Feld 700n 99 ; Barlo
+2. Der Titel [„Beiträge zur Chronik des Hofes und der Familie Essing in Barlo“](http://nwbib.de/HT017438036) (EJa 2010) enthält im Feld 700n 99; Barlo <Bocholt, Borken, Borken>
 
-2. Der Titel „Beiträge zur Chronik des Hofes und der Familie Essing in Barlo“(EJa 2010) enthält im Feld 700n 99; Barlo <Bocholt, Borken, Borken>
-
-Beide Titel enthalten den gleichen Link zu Wikidata: http://www.wikidata.org/entity/Q808328 
-
-und die gleichen Koordinaten: "51.886388888889,6.6611111111111".
+Beide Titel enthalten den gleichen [Link zu Wikidata](http://www.wikidata.org/entity/Q808328) und die gleichen Koordinaten: "51.886388888889,6.6611111111111".
 
 Beide Titel könnten also in der Raumsystematik an der gleichen Stelle unter „Bocholt“ | „Barlo“ angezeigt werden.
 
