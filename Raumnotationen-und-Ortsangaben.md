@@ -15,7 +15,7 @@ Eine andere Ursache für doppelte Eintragungen im PNN-Index ist die GND-Regel, d
 
 **Mögliche Darstellungsweise:**
 
-![Mockup Darstellung Raumklassifikation](https://app.seafile.de/f/b118425447/?dl=1)
+![Mockup Darstellung Raumklassifikation](https://app.syncwerk.com/f/b118425447/?dl=1)
 
 Die leeren Kreissymbole vor den Namen deuten eine geöffnete Systemstelle an, die gefüllten Kreissymbole deuten eine geschlossene Systemstelle an (wie die Plus- und Minuszeichen bei der Sachsystematik). Beim Ort „Bocholt“ ist die Raumsystematik bis zur Ortsteil-Ebene geöffnet dargestellt (farblich hellrot unterlegt, damit es schneller zu findet ist; diese Farbe sollte aber in der tatsächlichen Raumsystematik nicht vorkommen). Rechts neben den Raumnotationen wäre eine differenzierte Anzeige der Anzahl an verknüpfen Titeln für die gesamte Gemeinde, aber auch für den Hauptort und die einzelnen Ortsteile wünschenswert.
 
