@@ -17,9 +17,9 @@ Eine Lösung sollte die genannten Ziele erreichen und möglichst nachhaltig sein
 
 Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
-## Abdeckung: orte und Hierarchien
+## Abdeckung: Orte und Hierarchien
 
-- 
+-> https://github.com/hbz/nwbib/issues/389
 
 ## Vorteile
 
