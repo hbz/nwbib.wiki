@@ -17,6 +17,21 @@ Eine Lösung sollte die genannten Ziele erreichen und möglichst nachhaltig sein
 
 Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
+## Vorteile
+
+- Im Gegensatz zur GND enthält Wikidata Angaben zu Ortshierarchien bzw. eine einfache Möglichkeit fehlende Hierarchien zu ergänzen.
+- Wikidata stellt eine kostenlose Infrastruktur zur Pflege und Versionierung der Nordmaten dar. Entwicklungskosten für eine mögliche NWBib-spezifische Lösung werden gespart.
+- Wikidata enthält bereit seine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werden können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
+   - Links zu Wappen und Bildern, die Im Kontext der NWBib angezeigt werden könnten
+   - Links zu Wikipedia-Artikeln mit Beschreibungstexten über die Orte, die innerhalb der NWBib genutzt werden könnten.
+   - Sonstige Informationen wie Einwohnerzahl, Wappen etc.
+- Wikidata ist offen editierbar durch alle Interessierten. Dadurch sind hohe Aktualität und schnelle Korrekturen gewährleistet.
+
+## Nachteile
+
+- In Wikidata fehlende Orte und Hierarchien müssten durch das lobid-Team und die NWbib-Redaktion (halb-)automatisch ergänzt werden.
+- Wikidata ist offen editierbar durch alle Interessierten. Dies ermöglicht die Ergänzung inkorrekter Informationen durch Dritte und Vandalismus.
+
 ## Abdeckung: Orte und Hierarchien
 
 - Derzeit sind 70875 administrative Einheiten in NRW in Wikidata verzeichnet: http://tinyurl.com/y7mucqff). Darin sind auch Naturschutzgebiete und Wahlkreise enthalten, die im Kontext der NWBib (bisher) nicht für die Ortsverschlagwortung verwendet werden.
@@ -49,18 +64,3 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
-
-## Vorteile
-
-- Im Gegensatz zur GND enthält Wikidata Angaben zu Ortshierarchien bzw. eine einfache Möglichkeit fehlende Hierarchien zu ergänzen.
-- Wikidata stellt eine kostenlose Infrastruktur zur Pflege und Versionierung der Nordmaten dar. Entwicklungskosten für eine mögliche NWBib-spezifische Lösung werden gespart.
-- Wikidata enthält bereit seine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werden können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
-   - Links zu Wappen und Bildern, die Im Kontext der NWBib angezeigt werden könnten
-   - Links zu Wikipedia-Artikeln mit Beschreibungstexten über die Orte, die innerhalb der NWBib genutzt werden könnten.
-   - Sonstige Informationen wie Einwohnerzahl, Wappen etc.
-- Wikidata ist offen editierbar durch alle Interessierten. Dadurch sind hohe Aktualität und schnelle Korrekturen gewährleistet.
-
-## Nachteile
-
-- In Wikidata fehlende Orte und Hierarchien müssten durch das lobid-Team und die NWbib-Redaktion (halb-)automatisch ergänzt werden.
-- Wikidata ist offen editierbar durch alle Interessierten. Dies ermöglicht die Ergänzung inkorrekter Informationen durch Dritte und Vandalismus.
