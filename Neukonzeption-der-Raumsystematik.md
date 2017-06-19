@@ -53,6 +53,10 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 
 - [Liste der ehemaligen NRW-Kreise](https://de.wikipedia.org/wiki/Kategorie:Ehemaliger_Landkreis_in_Nordrhein-Westfalen) durchgehen und nötigen Daten ("liegt in Verwaltungseinheit", Wappen etc.) ergänzen. (Bis "M" bereits viel erledigt.)
 
+### Kreisfreie Städte
+
+Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.org/wiki/Q586) und [Essen](https://www.wikidata.org/wiki/Q2066) nicht in der Ergebnisliste auf???)
+
 ### Ämter
 
 #### Beispiele
@@ -61,6 +65,6 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
 #### To Dos
-
+Quer
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
