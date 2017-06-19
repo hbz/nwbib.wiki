@@ -21,7 +21,7 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
 Derzeit sind 70875 administrative Einheiten in NRW in Wikidata verzeichnet (http://tinyurl.com/y7mucqff). Darin sind auch Naturschutzgebiete und Wahlkreise enthalten, die im Kontext der NWBib (bisher) nicht für die Ortsverschlagwortung verwendet werden. Die Abdeckung historischer Einheiten scheint gut zu sein.
 
-Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit knapp 200 Einheiten direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/y8r5c9x2. Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/y7hmefyj.
+Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit knapp 200 Einheiten direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/y8r5c9x2. Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 
 ### Beispiele
 
