@@ -19,7 +19,12 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
 ## Abdeckung: Orte und Hierarchien
 
--> https://github.com/hbz/nwbib/issues/389
+Derzeit sind 70875 administrative Einheiten in NRW in WIkidata verzeichnet (http://tinyurl.com/y7mucqff). Die Abdeckung historischer Einheiten scheint gut zu sein.
+
+### Beispiele
+
+- [Amt Altenbeken](http://www.wikidata.org/wiki/Q478872) im alten [Kreis Paderborn](https://www.wikidata.org/wiki/Q1787449)
+
 
 ## Vorteile
 
