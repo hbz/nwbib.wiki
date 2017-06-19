@@ -28,16 +28,19 @@ Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern 
 
 Es gibt derzeit ca. 100 (historische wie aktuelle) Kreise in NRW in Wikidata: http://tinyurl.com/y83xuajp
 
+#### To Dos
+
+- [Liste der ehemaligen NRW-Kreise](https://de.wikipedia.org/wiki/Kategorie:Ehemaliger_Landkreis_in_Nordrhein-Westfalen) durchgehen und nötigen Daten ("liegt in Verwaltungseinheit", Wappen etc.) ergänzen. (Bis "M" bereits viel erledigt.)
+
 ### Ämter
 
-**Beispiele**
+#### Beispiele
 
 - [Amt Altenbeken](http://www.wikidata.org/wiki/Q478872) im alten [Kreis Paderborn](https://www.wikidata.org/wiki/Q1787449)
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
-**To Dos**
+#### To Dos
 
-- [Liste der ehemaligen NRW-Kreise](https://de.wikipedia.org/wiki/Kategorie:Ehemaliger_Landkreis_in_Nordrhein-Westfalen) durchgehen und nötigen Daten ("liegt in Verwaltungseinheit", Wappen etc.) ergänzen
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
 
