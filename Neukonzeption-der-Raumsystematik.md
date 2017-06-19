@@ -28,6 +28,11 @@ Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern 
 - [Amt Altenbeken](http://www.wikidata.org/wiki/Q478872) im alten [Kreis Paderborn](https://www.wikidata.org/wiki/Q1787449)
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
+### To Dos
+
+- Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
+- Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
+
 ## Vorteile
 
 - Im Gegensatz zur GND enthält Wikidata Angaben zu Ortshierarchien bzw. eine einfache Möglichkeit fehlende Hierarchien zu ergänzen.
