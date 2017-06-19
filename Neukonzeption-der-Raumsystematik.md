@@ -23,12 +23,18 @@ Derzeit sind 70875 administrative Einheiten in NRW in Wikidata verzeichnet (http
 
 Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit knapp 200 Einheiten direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/y8r5c9x2. Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 
-### Beispiele
+### Kreise
+
+
+
+### Ämter
+
+**Beispiele**
 
 - [Amt Altenbeken](http://www.wikidata.org/wiki/Q478872) im alten [Kreis Paderborn](https://www.wikidata.org/wiki/Q1787449)
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
-### To Dos
+**To Dos**
 
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
@@ -36,9 +42,9 @@ Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern 
 ## Vorteile
 
 - Im Gegensatz zur GND enthält Wikidata Angaben zu Ortshierarchien bzw. eine einfache Möglichkeit fehlende Hierarchien zu ergänzen.
-- Wikidata stellt eine kostelnlose Infrastruktur zur Pflege und Versionierung der Nordmaten dar. Entwicklungskosten für eine mögliche NWBib-spezifische Lösung werden gespart.
-- Wikidata enthält bereit seine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werdn können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
-   - Links zu Bildern, die Im Kontext der NWBib angezeigt werden könnten
+- Wikidata stellt eine kostenlose Infrastruktur zur Pflege und Versionierung der Nordmaten dar. Entwicklungskosten für eine mögliche NWBib-spezifische Lösung werden gespart.
+- Wikidata enthält bereit seine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werden können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
+   - Links zu Wappen und Bildern, die Im Kontext der NWBib angezeigt werden könnten
    - Links zu Wikipedia-Artikeln mit Beschreibungstexten über die Orte, die innerhalb der NWBib genutzt werden könnten.
    - Sonstige Informationen wie Einwohnerzahl, Wappen etc.
 - Wikidata ist offen editierbar durch alle Interessierten. Dadurch sind hohe Aktualität und schnelle Korrekturen gewährleistet.
