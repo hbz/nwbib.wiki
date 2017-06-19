@@ -24,6 +24,10 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
 Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit knapp 200 Einheiten direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/y8r5c9x2. Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 
+### Regierungsbezirke
+
+Alle fünf aktuellen sowie die zwei historischen Regierungsbezirke sind in Wikidata verzeichnet: http://tinyurl.com/ycsk8ojg
+
 ### Kreise
 
 Es gibt derzeit ca. 100 (historische wie aktuelle) Kreise in NRW in Wikidata: http://tinyurl.com/y83xuajp
