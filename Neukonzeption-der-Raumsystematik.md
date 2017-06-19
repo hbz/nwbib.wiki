@@ -25,7 +25,7 @@ Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern 
 
 ### Kreise
 
-
+Es gibt derzeit ca. 100 (historische wie aktuelle) Kreise in NRW in Wikidata: http://tinyurl.com/y83xuajp
 
 ### Ämter
 
