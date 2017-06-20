@@ -67,3 +67,15 @@ Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.or
 #### To Do
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
+
+# Ein Workflow der Ortsverschlagwortung mit Wikidata
+
+In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung mit Wikidata entworfen.
+
+## Voraussetzung
+
+- Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
+- Ein UI zum Durchsuchen und Browsen der auf Wikidata basierenden Ortshierarchie ist verfügbar.
+
+## Workflow
+
