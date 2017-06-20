@@ -49,7 +49,7 @@ Es sind derzeit ca. 100 (historische wie aktuelle) Kreise in NRW als solche in W
 
 Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben eine Menge von Informationen, z.B. Wappen, URL der offiziellen Webseite, LAgekarte, GND-ID.
 
-#### To Dos
+#### To Do
 
 - [Liste der ehemaligen NRW-Kreise](https://de.wikipedia.org/wiki/Kategorie:Ehemaliger_Landkreis_in_Nordrhein-Westfalen) durchgehen und nötigen Daten ("liegt in Verwaltungseinheit", Wappen etc.) ergänzen. (Bis "M" bereits viel erledigt.)
 
@@ -64,7 +64,7 @@ Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.or
 - [Amt Altenbeken](http://www.wikidata.org/wiki/Q478872) im alten [Kreis Paderborn](https://www.wikidata.org/wiki/Q1787449)
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
-#### To Dos
+#### To Do
 Quer
 - Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
