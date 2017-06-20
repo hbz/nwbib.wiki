@@ -79,3 +79,4 @@ In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung 
 
 ## Workflow
 
+![wikidata-based workflow](https://app.syncwerk.de/f/81c73fcfc3/?raw=1)
