@@ -10,8 +10,11 @@ Eine Lösung sollte die genannten Ziele erreichen und möglichst nachhaltig sein
 
 # Anforderungen
 
-- Abdeckung: Die Normdaten sollten alle Orte abdecken, die bis jetzt in der Ortsverschlagwortung genutzt wurden. Darüber hinaus sollten flächendeckend die Ortshierarchien enthalten sein.
-- Erweiterbarkeit: Die Normdaten sollten durch die NWBib-Redaktion korrigiert und erweitert werden können.
+1. Abdeckung: Die Normdaten sollten alle Orte abdecken, die bis jetzt in der Ortsverschlagwortung genutzt wurden.
+2. Die hierarchischen Beziehungen zwischen den Orten (z.B. Stadt -> Stadtteil) sollten flächendeckend enthalten sein.
+3. Erweiterbarkeit: Die Normdaten sollten durch die NWBib-Redaktion korrigiert und erweitert werden können.
+
+Die GND fällt als mögliche Normdatenquelle aus, weil sie keine Hierarchien enthält.
 
 # Wikidata
 
@@ -39,7 +42,9 @@ In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung 
 ### Voraussetzungen
 
 - Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
-- Ein graphisches User Interface zum Durchsuchen und Browsen der auf Wikidata basierenden NWBib-Ortshierarchie ist verfügbar. Eine regelmäßige Aktualisierung der Datenbasis (sprich: ein Export der NRW-Orte aus Wikidata) findet statt.
+- Ein graphisches User Interface zum Durchsuchen und Browsen der auf Wikidata basierenden NWBib-Ortshierarchie ist verfügbar. Eine regelmäßige Aktualisierung der Datenbasis (sprich: ein Export der in der NWBib genutzen Orte aus Wikidata) findet statt.
+
+Frage: Soll die Ortssystematik alle NRW-Orte enthalten oder nur jene, mit denen NWBib-Titel verschlagwortet sind?
 
 ### Workflow Verschlagwortung
 
@@ -68,9 +73,15 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 
 ### Kreisfreie Städte
 
-Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.org/wiki/Q586), [Bochum](https://www.wikidata.org/wiki/Q2103) und [Essen](https://www.wikidata.org/wiki/Q2066) nicht in der Ergebnisliste auf???)
+Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.org/wiki/Q586) und [Bochum](https://www.wikidata.org/wiki/Q2103) nicht in der Ergebnisliste auf??? Siehe auch )
+
+### Stadtteile
+
+- 7710 Stadtteile in NRW in Wikidata: http://tinyurl.com/yc4tyzp6
 
 ### Ämter
+
+Die Abdeckung mit historischen Ämtern in NRW sieht gut aus. Allerings müssen noch Datenergänzungen vorgenommen werden.
 
 #### Beispiele
 
