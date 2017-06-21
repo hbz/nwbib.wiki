@@ -43,7 +43,7 @@ In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung 
 
 ### Workflow Verschlagwortung
 
-![wikidata-based workflow](https://app.syncwerk.de/f/81c73fcfc3/?raw=1)
+![wikidata-based workflow](https://app.syncwerk.de/f/30b3cfae61/?raw=1)
 
 ## Abdeckung: Orte und Hierarchien
 
