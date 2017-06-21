@@ -24,8 +24,8 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
 - Im Gegensatz zur GND enthält Wikidata Angaben zu Ortshierarchien bzw. eine einfache Möglichkeit fehlende Hierarchien zu ergänzen.
 - Wikidata stellt eine kostenlose Infrastruktur zur Pflege und Versionierung der Nordmaten dar. Entwicklungskosten für eine mögliche NWBib-spezifische Lösung werden gespart.
-- Wikidata enthält bereit seine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werden können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
-   - Links zu Wappen und Bildern, die Im Kontext der NWBib angezeigt werden könnten
+- Wikidata enthält bereits eine Menge von Daten und Informationen, die im Nontext der NWBib genutzt werden können. Neben Namensformen, Hierarchien und Geokoordinaten sind dies z.B.:
+   - Links zu Wappen und Bildern, die im Kontext der NWBib angezeigt werden könnten
    - Links zu Wikipedia-Artikeln mit Beschreibungstexten über die Orte, die innerhalb der NWBib genutzt werden könnten.
    - Sonstige Informationen wie Einwohnerzahl, Wappen etc.
 - Wikidata ist offen editierbar durch alle Interessierten. Dadurch sind hohe Aktualität und schnelle Korrekturen gewährleistet.
