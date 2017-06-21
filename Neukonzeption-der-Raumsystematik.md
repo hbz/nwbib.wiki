@@ -73,7 +73,7 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 
 ### Kreisfreie Städte
 
-Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.org/wiki/Q586) und [Bochum](https://www.wikidata.org/wiki/Q2103) nicht in der Ergebnisliste auf??? Siehe auch )
+Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.org/wiki/Q586) und [Bochum](https://www.wikidata.org/wiki/Q2103) nicht in der Ergebnisliste auf??? Siehe auch https://twitter.com/acka47/status/877460344196784129)
 
 ### Stadtteile
 
