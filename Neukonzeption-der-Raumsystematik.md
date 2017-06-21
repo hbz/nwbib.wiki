@@ -47,7 +47,7 @@ Alle fünf aktuellen sowie die zwei historischen Regierungsbezirke sind in Wikid
 
 Es sind derzeit ca. 100 (historische wie aktuelle) Kreise in NRW als solche in Wikidata erfasst: http://tinyurl.com/y83xuajp
 
-Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben eine Menge von Informationen, z.B. Wappen, URL der offiziellen Webseite, LAgekarte, GND-ID.
+Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben eine Menge von Informationen, z.B. [Wappen](http://tinyurl.com/ybxc6j78), URL der offiziellen Webseite, [Lagekarte](http://tinyurl.com/yadt8g7c), [GND-ID](http://tinyurl.com/yd4dz2yc).
 
 #### To Do
 
