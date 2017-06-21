@@ -36,7 +36,7 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 
 In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung mit Wikidata entworfen.
 
-### Voraussetzung
+### Voraussetzungen
 
 - Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
 - Ein graphisches User Interface zum Durchsuchen und Browsen der auf Wikidata basierenden NWBib-Ortshierarchie ist verfügbar. Eine regelmäßige Aktualisierung der Datenbasis (sprich: ein Export der NRW-Orte aus Wikidata) findet statt.
