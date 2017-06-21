@@ -37,7 +37,7 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 - Derzeit sind 70875 administrative Einheiten in NRW in Wikidata verzeichnet: http://tinyurl.com/y7mucqff). Darin sind auch Naturschutzgebiete und Wahlkreise enthalten, die im Kontext der NWBib (bisher) nicht für die Ortsverschlagwortung verwendet werden.
 - Ohne Wahlkreise, Natur- und Landschaftsschutzgebiete und Landschaftsverbände sind es knapp 58.000: http://tinyurl.com/y9a9g4sj
 
-Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit knapp 200 Einheiten direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/y8r5c9x2. Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
+Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit 60 ehemalige Ämter direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/yc6dpb5n. Diese Ämter müssen noch einem Regierungsbezirk zugeordnet werden.
 
 ### Regierungsbezirke
 
@@ -65,7 +65,7 @@ Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.or
 - [Amt Bestwig](https://www.wikidata.org/wiki/Q478970) ist noch keinem Regierungsbezirk zugewiesen.
 
 #### To Do
-- Insbesondere > 50 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
+- Ca. 60 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
 
 # Ein Workflow der Ortsverschlagwortung mit Wikidata
