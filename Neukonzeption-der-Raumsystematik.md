@@ -32,6 +32,19 @@ Das lobid-Team favorisiert die Nutzung von Wikidata als Normdatei.
 - In Wikidata fehlende Orte und Hierarchien müssten durch das lobid-Team und die NWbib-Redaktion (halb-)automatisch ergänzt werden.
 - Wikidata ist offen editierbar durch alle Interessierten. Dies ermöglicht die Ergänzung inkorrekter Informationen durch Dritte und Vandalismus.
 
+## Ein Workflow der Ortsverschlagwortung mit Wikidata
+
+In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung mit Wikidata entworfen.
+
+### Voraussetzung
+
+- Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
+- Ein graphisches User Interface zum Durchsuchen und Browsen der auf Wikidata basierenden NWBib-Ortshierarchie ist verfügbar. Eine regelmäßige Aktualisierung der Datenbasis (sprich: ein Export der NRW-Orte aus Wikidata) findet statt.
+
+### Workflow Verschlagwortung
+
+![wikidata-based workflow](https://app.syncwerk.de/f/81c73fcfc3/?raw=1)
+
 ## Abdeckung: Orte und Hierarchien
 
 - Derzeit sind 70875 administrative Einheiten in NRW in Wikidata verzeichnet: http://tinyurl.com/y7mucqff). Darin sind auch Naturschutzgebiete und Wahlkreise enthalten, die im Kontext der NWBib (bisher) nicht für die Ortsverschlagwortung verwendet werden.
@@ -67,16 +80,3 @@ Query: http://tinyurl.com/yamlmqbf (Warum tauchen [Bonn](https://www.wikidata.or
 #### To Do
 - Ca. 60 historische Ämter müssen zum Teil noch einem Regierungsbezirk zugeordnet werden, siehe http://tinyurl.com/yc6dpb5n.
 - Darüber hinaus gibt es noch gut 80 Ämter, wo generell eine Verweis auf NRW oder eine Untereinheit fehlt, siehe https://de.wikipedia.org/wiki/Kategorie:Ehemaliges_Amt_in_Nordrhein-Westfalen.
-
-# Ein Workflow der Ortsverschlagwortung mit Wikidata
-
-In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung mit Wikidata entworfen.
-
-## Voraussetzung
-
-- Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
-- Ein UI zum Durchsuchen und Browsen der auf Wikidata basierenden Ortshierarchie ist verfügbar.
-
-## Workflow
-
-![wikidata-based workflow](https://app.syncwerk.de/f/81c73fcfc3/?raw=1)
