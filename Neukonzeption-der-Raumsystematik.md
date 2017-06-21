@@ -41,7 +41,7 @@ In diesem Abschnitt wird ein möglicher Workflow der NWBib-Ortsverschlagwortung 
 
 ### Voraussetzungen
 
-- Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Q-IDs ausgetauscht worden.
+- Freitexte aus Feld 700n (Notationen 99, 97, 96, 74, 72, 54, 52, 37, 36, 35, 28, 24, 14, 12, 10) sind auf Wikidata gemappt und im Aleph-System durch Wikidata-IDs (auch "QID" genannt, weil alle mit einem "Q" beginnen) ausgetauscht worden.
 - Ein graphisches User Interface zum Durchsuchen und Browsen der auf Wikidata basierenden NWBib-Ortshierarchie ist verfügbar. Eine regelmäßige Aktualisierung der Datenbasis (sprich: ein Export der in der NWBib genutzen Orte aus Wikidata) findet statt.
 
 Frage: Soll die Ortssystematik alle NRW-Orte enthalten oder nur jene, mit denen NWBib-Titel verschlagwortet sind?
