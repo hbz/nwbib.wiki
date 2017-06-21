@@ -65,7 +65,11 @@ Alle fünf aktuellen sowie die zwei historischen Regierungsbezirke sind in Wikid
 
 Es sind derzeit ca. 100 (historische wie aktuelle) Kreise in NRW als solche in Wikidata erfasst: http://tinyurl.com/y83xuajp
 
-Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben eine Menge von Informationen, z.B. [Wappen](http://tinyurl.com/ybxc6j78), URL der offiziellen Webseite, [Lagekarte](http://tinyurl.com/yadt8g7c), [GND-ID](http://tinyurl.com/yd4dz2yc).
+Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben eine Menge von Informationen. Beispiele:
+- [Wappen](http://tinyurl.com/ybxc6j78)
+- URL der offiziellen Webseite
+- [Lagekarte](http://tinyurl.com/yadt8g7c)
+- [GND-ID](http://tinyurl.com/yd4dz2yc).
 
 #### To Do
 
@@ -73,11 +77,16 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 
 ### Kreisfreie Städte
 
-Query: http://tinyurl.com/yamlmqbf
+Es sind alle 22 kreisfreien Städte vorhanden (http://tinyurl.com/yamlmqbf) mit vielerlei Informationen, zum Beispiel:
+- [Wappen](http://tinyurl.com/yawlsgb9)
+- [Lagekarte](http://tinyurl.com/ybdafdu3)
+- [Einwohnerzahl](http://tinyurl.com/y7nyy7uq)
+- [GND-Nummern](http://tinyurl.com/ybm5xugb)
 
 ### Stadtteile
 
 - 7710 Stadtteile in NRW in Wikidata: http://tinyurl.com/yc4tyzp6
+- 538 dieser Stadtteile ist derzeit eine GND-ID zugeordnet: http://tinyurl.com/y8od7hsu
 
 ### Ämter
 
