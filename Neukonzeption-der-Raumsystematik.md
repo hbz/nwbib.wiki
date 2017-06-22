@@ -69,7 +69,7 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 - [Wappen](http://tinyurl.com/ybxc6j78)
 - URL der offiziellen Webseite
 - [Lagekarte](http://tinyurl.com/yadt8g7c)
-- [GND-ID](http://tinyurl.com/yd4dz2yc).
+- [GND-Nummer](http://tinyurl.com/yd4dz2yc).
 
 #### To Do
 
