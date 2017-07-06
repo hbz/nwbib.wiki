@@ -9,7 +9,7 @@
 ## 2. Als letztes von NWBib-Redaktionsbibliotheken modifizierte Titel
 
 Titel aus 1.2., 
-   1. die als letztes von der ULB Düsseldorf (DE-5) modifiziert wurden: http://tinyurl.com/modifiedBy-DE5
+   1. die als letztes von der ULB Bonn (DE-5) modifiziert wurden: http://tinyurl.com/modifiedBy-DE5
    2. die als letztes von der ULB Münster (DE-6) modifiziert wurden: http://tinyurl.com/modifiedBy-DE6
    3. die als letztes von der ULB Düsseldorf (DE-61) modifiziert wurden: http://tinyurl.com/modifiedBy-DE61
 
@@ -17,6 +17,6 @@ Titel aus 1.2.,
 ## 3. Titel ohne modifizierende Institution, die von NWBib-Redaktionsbibliotheken erstellt wurden
 
 Titel aus 1.3,
-1. die von der ULB Düsseldorf (DE-5) katalogisiert wurden: http://tinyurl.com/createdBy-DE5
+1. die von der ULB Bonn (DE-5) katalogisiert wurden: http://tinyurl.com/createdBy-DE5
 2. die von der ULB Münster (DE-6) katalogisiert wurden: http://tinyurl.com/createdBy-DE6
 3. die von der ULB Düsseldorf (DE-61) katalogisiert wurden: http://tinyurl.com/createdBy-DE61
