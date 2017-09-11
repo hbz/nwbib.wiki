@@ -1,3 +1,9 @@
+# Vorarbeiten der ULB Münster
+
+- [Erweiterung und Präsentation der Systematik der Nordrhein-Westfälischen
+Bibliographie: klassifikatorische Probleme, Vorschläge, Anfragen](https://app.syncwerk.de/f/d1af5e02cc/?raw=1) (PDF): Die Kolleginnen und Kollegen der ULB Münster haben Anfang September 2017 dieses Papier zur geplanten Modernisierung der NWBib-Ortssystematik vorgelegt. 
+- [Gliederungsvorschlag der ULB Münster für die erweiterte Systematik](https://app.syncwerk.de/f/646b5a79f0/?raw=1) (xslx)
+
 # Ziele
 
 - hierarchische Darstellung der Raumnotationen nach Regierungsbezirken, Kreisen, Orten und Ortsteilen (entsprechend der Verwaltungsstruktur in NRW)
