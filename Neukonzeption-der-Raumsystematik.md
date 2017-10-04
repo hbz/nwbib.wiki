@@ -63,7 +63,7 @@ Frage: Soll die Ortssystematik alle NRW-Orte enthalten oder nur jene, mit denen 
 - Derzeit sind gut 10.000 administrative Einheiten in NRW in Wikidata verzeichnet: http://tinyurl.com/y7mucqff). Darin sind auch Naturschutzgebiete und Wahlkreise enthalten, die im Kontext der NWBib (bisher) nicht für die Ortsverschlagwortung verwendet werden.
 - Ohne Wahlkreise, Natur- und Landschaftsschutzgebiete und Landschaftsverbände sind es gut 8.000: http://tinyurl.com/ycwa2mdk
 
-Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit 60 ehemalige Ämter direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/yc6dpb5n. Diese Ämter müssen noch einem Regierungsbezirk zugeordnet werden. (**Update**: Mittlerweile wurde beschlossen, Ämter nicht (mehr) in der Systematik zu benutzen.)
+Was die Hierarchisierung angeht, muss noch genauer untersucht werden, inwiefern die verschiedenen Einheiten mit der jeweils höheren sie enthaltenen Einheit verknüpft sind. So sind derzeit 60 ehemalige Ämter direkt mit NRW selbst verknüpft, siehe http://tinyurl.com/yc6dpb5n. Diese Ämter müssen noch einem Regierungsbezirk zugeordnet werden. (**Update**: *Mittlerweile wurde beschlossen, Ämter nicht (mehr) in der Systematik zu benutzen.*)
 
 ### Regierungsbezirke
 
@@ -98,7 +98,7 @@ Es sind alle 22 kreisfreien Städte vorhanden (http://tinyurl.com/yamlmqbf) mit 
 
 ### Ämter
 
-**Update**: Wie oben erwähnt, wurde mittlerweile beschlossen, Ämter nicht (mehr) in der Systematik zu benutzen.
+**Update**: *Wie oben erwähnt, wurde mittlerweile beschlossen, Ämter nicht (mehr) in der Systematik zu benutzen.*
 
 Die Abdeckung mit historischen Ämtern in NRW sieht gut aus. Allerdings müssen noch Datenergänzungen vorgenommen werden.
 
