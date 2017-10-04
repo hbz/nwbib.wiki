@@ -86,19 +86,21 @@ Alle 31 aktuell bestehenden Kreise ([Query](http://tinyurl.com/y8ck7qqs)) haben 
 ### Kreisfreie Städte
 
 Es sind alle 22 kreisfreien Städte vorhanden (http://tinyurl.com/yamlmqbf) mit vielerlei Informationen, zum Beispiel:
-- [Wappen](http://tinyurl.com/yawlsgb9)
-- [Lagekarte](http://tinyurl.com/ybdafdu3)
-- [Einwohnerzahl](http://tinyurl.com/y7nyy7uq)
-- [GND-Nummern](http://tinyurl.com/ybm5xugb)
+- [Wappen](http://tinyurl.com/y9vmeuv6)
+- [Lagekarte](http://tinyurl.com/y7ctek3q)
+- [Einwohnerzahl](http://tinyurl.com/y9dc3llw)
+- [GND-Nummern](http://tinyurl.com/y8rd3grh)
 
 ### Stadtteile
 
 - 7710 Stadtteile in NRW in Wikidata: http://tinyurl.com/yc4tyzp6
-- 538 dieser Stadtteile ist derzeit eine GND-ID zugeordnet: http://tinyurl.com/y8od7hsu
+- ~538~ 565 dieser Stadtteile ist derzeit eine GND-ID zugeordnet: http://tinyurl.com/ycbmqnrm
 
 ### Ämter
 
-Die Abdeckung mit historischen Ämtern in NRW sieht gut aus. Allerings müssen noch Datenergänzungen vorgenommen werden.
+**Update**: Wie oben erwähnt, wurde mittlerweile beschlossen, Ämter nicht (mehr) in der Systematik zu benutzen.
+
+Die Abdeckung mit historischen Ämtern in NRW sieht gut aus. Allerdings müssen noch Datenergänzungen vorgenommen werden.
 
 #### Beispiele
 
