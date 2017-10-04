@@ -22,7 +22,7 @@ Eine Lösung sollte die genannten Ziele erreichen und möglichst nachhaltig sein
 2. Die hierarchischen Beziehungen zwischen den Orten (z.B. Stadt -> Stadtteil) sollten flächendeckend enthalten sein.
 3. Erweiterbarkeit: Die Normdaten sollten durch die NWBib-Redaktion korrigiert und erweitert werden können.
 
-Die GND fällt als mögliche Normdatenquelle aus, weil sie keine Hierarchien enthält.
+Die GND enthält kaum Hierarchien. Von [knapp 300.000 Geographika](http://test.lobid.org/authorities/search?q=*+AND+type:%22PlaceOrGeographicName%22) in der GND haben [etwa 12.5000](http://test.lobid.org/authorities/search?q=hierarchicalSuperiorOfPlaceOrGeographicName%3A*+AND+type%3A%22PlaceOrGeographicName%22) eine übergeordnete administrative Einheit angegeben. Aus diesem Grund wäre sie nur mit sehr großem Editierungsaufwand als alleinige Normdatei zur Generierung der Systematik nutzbar.
 
 # Wikidata
 
