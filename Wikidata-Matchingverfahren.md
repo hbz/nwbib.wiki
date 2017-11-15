@@ -68,9 +68,9 @@ Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davo
 
 ### Fehlerarten
 
-Unter https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a finden sich 37 kommentierte Beispiele von Mismatches. Sie basiert auf der Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende x Fälle unterscheiden:
+Unter https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a finden sich 36 kommentierte Beispiele von Mismatches. Sie basiert auf der Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende x Fälle unterscheiden:
 
 1. Der NWBib-Eintrag bezieht sich auf etwas, das keine Verwaltungseinheit (mehr) ist. Beispiele: "Wanne-Eickel" und "Höxter Corvey" (ehemalige Benediktinerabtei und Schloss) (17 Fälle)
-2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (11 Fälle) 
+2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (10 Fälle) 
 3. Der NWBib-Eintrag bezieht sich auf einen Ortsteil, der keinen Wikidata-Eintrag hat. Beispiel: "Rheine-Bentlage" (8 Fälle)
 4. Unklare Problematik . ein Fall: "Menden (Rheinland)"
