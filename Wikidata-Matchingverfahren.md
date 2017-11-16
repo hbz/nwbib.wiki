@@ -67,15 +67,15 @@ Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCov
 
 ### Bewertung
 
-Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Dabei wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. (Es gibt einfach keine Verwaltungseinheit names "Köln-Süd",w eshalb der Match eigentlich besser nicht sein kann.)
+Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Das Problem ist hier aber nicht das Verfahren, sondern dass es schlicht keinen vollständig zum String passenden Eintrag in Wikidata gibt. (In diesem Fall wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Es gibt einfach keine Verwaltungseinheit names "Köln-Süd", weshalb der Match eigentlich besser nicht sein kann.) 
 
-
+Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu denen es – aus verschiedenen Gründen – keinen passenden Wikidata-Eintrag einer Verwaltungseinheit in NRW gibt.
 
 ### Fehlerarten
 
-Unter https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a finden sich 31 kommentierte Beispiele von Mismatches. Die Liste ist das Ergebnis einer Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende x Fälle unterscheiden:
+Unter https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a finden sich 31 kommentierte Beispiele von Mismatches. Die Liste ist das Ergebnis einer Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende 4 Fälle unterscheiden:
 
 1. Der NWBib-Eintrag bezieht sich auf etwas, das keine Verwaltungseinheit (mehr) ist. Beispiele: "Wanne-Eickel" und "Höxter Corvey" (ehemalige Benediktinerabtei und Schloss) (17 Fälle)
 2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (11 Fälle) 
 3. Der NWBib-Eintrag bezieht sich auf einen Ortsteil, der keinen Wikidata-Eintrag hat. Beispiel: "Rheine-Bentlage" (8 Fälle)
-4. Unklare Problematik . ein Fall: "Menden (Rheinland)"
+4. Unklare Problematik . Ein Fall: "Menden (Rheinland)"
