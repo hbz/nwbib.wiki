@@ -60,7 +60,7 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 |---|---|---|---|
 |   | <3  | 1197  | 9.557  |
 |   | 3-4  | 227 | 8.739  |
-|   | >4  | 5820  | 286.863 |
+|   | ≥4  | 5820  | 286.863 |
 | **Summe**  |  |  7244 | 305.150  |
 
 ### Bewertung
