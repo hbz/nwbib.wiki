@@ -67,7 +67,7 @@ Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCov
 
 ### Bewertung
 
-Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können vollzogen werden können. Unter http://stats.lobid.org/scoreCoverageCsv.csv findet sich eine Liste aller Matchings mit einem Score <4. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Dabei wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Das Problem ist, dass es keine Verwaltungseinheit names "Köln-Süd" gibt.
+Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Dabei wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. (Es gibt einfach keine Verwaltungseinheit names "Köln-Süd",w eshalb der Match eigentlich besser nicht sein kann.)
 
 
 
