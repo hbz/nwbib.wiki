@@ -61,6 +61,8 @@ Mit diesem Matchingverfahren und einem Mindestscore von 0,4 (?) wird von den 286
 Hier eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert:
 Ergebnis von folgendem einfügen/verlinken: `curl -H "Accept: application/json" "http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial&size=3000" | jq .member[].coverage[] | sort | uiniq -c | sort -n -r > coverage-ohne-spatial.txt`
 
+Viele der Textstrings aus dem oberen teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
+
 ### Übersicht
 
 Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle Strings deren Vorkommen in den Daten die gematchtete QID und den Score enthält.
