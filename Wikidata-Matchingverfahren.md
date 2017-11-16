@@ -56,6 +56,8 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 ### Übersicht
 
+Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle Strings deren Vorkommen in den Daten die gematchtete QID und den Score enthält.
+
 |   | Score  | Anzahl Strings | Anzahl Titel |
 |---|---|---|---|
 |   | <3  | 1197  | 9.557  |
@@ -65,7 +67,7 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 ### Bewertung
 
-Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisch vollzogen werden können. Unter http://stats.lobid.org/scoreCoverageCsv.csv findet sich eine Liste aller Matchings mit einem Score <4. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Dabei wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Das Problem ist, dass es keine Verwaltungseinheit names "Köln-Süd" gibt.
+Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können vollzogen werden können. Unter http://stats.lobid.org/scoreCoverageCsv.csv findet sich eine Liste aller Matchings mit einem Score <4. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Dabei wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Das Problem ist, dass es keine Verwaltungseinheit names "Köln-Süd" gibt.
 
 
 
