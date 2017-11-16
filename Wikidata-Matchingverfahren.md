@@ -56,9 +56,12 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 ### Übersicht
 
-einfügen:
-- drei Spalten: Score, Anzahl Strings, Anzahl NWBib-Titel
-- drei bis vier Zeilen: Score >4, Score <4, Score <3
+|   | Score  | Anzahl Strings | Anzahl Titel |
+|---|---|---|---|
+|   | <3  | 1197  | 9.557  |
+|   | 3-4  | 227 | 8.739  |
+|   | >4  | 5820  | 286.863 |
+| **Summe**  |  |  7244 | 305.150  |
 
 ### Bewertung
 
