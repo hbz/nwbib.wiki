@@ -75,7 +75,9 @@ Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCov
 
 ### Bewertung
 
-Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Das Problem ist hier aber nicht das Verfahren, sondern dass es schlicht keinen vollständig zum String passenden Eintrag in Wikidata gibt. (In diesem Fall wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Es gibt einfach keine Verwaltungseinheit names "Köln-Süd", weshalb der Match eigentlich besser nicht sein kann.) 
+Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. EIne Ausnahme sind Landkreise, wo aufgrund unseres MAtchingverfahrens derzeit die Ortschaft bvorzugt wird, die denselben Namen wie der Kreis hat. (Wir arbeiten an einer Lösung).
+
+Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings 3,88. Das Problem ist hier aber nicht das Verfahren, sondern dass es schlicht keinen vollständig zum String passenden Eintrag in Wikidata gibt. (In diesem Fall wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Es gibt einfach keine Verwaltungseinheit names "Köln-Süd", weshalb der Match eigentlich besser nicht sein kann.) 
 
 Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu denen es – aus verschiedenen Gründen – keinen passenden Wikidata-Eintrag einer Verwaltungseinheit in NRW gibt.
 
