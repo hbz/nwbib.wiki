@@ -58,8 +58,7 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 Mit diesem Matchingverfahren und einem Mindestscore (von derzeit 0,4) wird von den 287.093 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) 284.375 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial). Es gibt 2718 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial) (572 Textstrings).
 
-Hier eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert:
-Ergebnis von folgendem einfügen/verlinken: `curl -H "Accept: application/json" "http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial&size=3000" | jq .member[].coverage[] | sort | uniq -c | sort -n -r > coverage-ohne-spatial.txt`
+Hier eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert: https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d
 
 Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
 
