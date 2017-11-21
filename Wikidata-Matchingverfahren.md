@@ -66,12 +66,12 @@ Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Kl
 
 Diese Übersicht basiert auf einer [CSV-Tabelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle Strings deren Vorkommen in den Daten die gematchtete QID und den Score enthält.
 
-|   | Score  | Anzahl Strings | Anzahl Titel |
+|   | Score  | Anzahl Strings | Vorkommen in NWBib |
 |---|---|---|---|
-|   | <3  | 1197  | 9.557  |
-|   | 3-4  | 227 | 8.739  |
-|   | ≥4  | 5820  | 286.863 |
-| **Summe**  |  |  7244 | 305.150  |
+|   | <3  | 1312  | 9.988  |
+|   | 3-4  | 222 | 14.204  |
+|   | ≥4  | 5820  | 280.189|
+| **Summe**  |  |  7212 | 304.381  |
 
 ### Bewertung
 
