@@ -60,8 +60,7 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
             "value":"Regierungsbezirk Düsseldorf"
           }
         }
-      },
-      ...
+      }
     ]
   }
 }
