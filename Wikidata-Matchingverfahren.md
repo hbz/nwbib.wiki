@@ -32,21 +32,38 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
 3. Beim Aufbau des lobid-Indexes wird der Suchindex aus 2.) mit den Orts-Texteinträgen aus der NWBib abgefragt. Das erste Ergebnis wird – soweit es einen Score von > x hat – in die lobid Daten übernommen. Beispiel:
 ```json
 {
-  "id":"http://lobid.org/resources/HT019410603#!",
-  "coverage":[
-    "Mülheim an der Ruhr"
-  ],
-  "spatial":[
-    {
-      "type":"Location",
-      "id":"http://www.wikidata.org/entity/Q2899",
-      "label":"Mülheim an der Ruhr",
-      "geo":{
-        "lat":51.428333333333,
-        "lon":6.8788888888889
-      }
-    }
-  ]
+  "hits":{
+    "total":48,
+    "max_score":3.2808776,
+    "hits":[
+      {
+        "_id":"Q2899",
+        "_score":3.2808776,
+        "_source":{
+          "spatial":{
+            "type":"Location",
+            "id":"http://www.wikidata.org/entity/Q2899",
+            "label":"Mülheim an der Ruhr",
+            "geo":{
+              "lat":51.428333333333,
+              "lon":6.8788888888889
+            }
+          },
+          "aliases":[
+            {
+              "language":"de",
+              "value":"Mülheim/Ruhr"
+            }
+          ],
+          "locatedIn":{
+            "language":"de",
+            "value":"Regierungsbezirk Düsseldorf"
+          }
+        }
+      },
+      ...
+    ]
+  }
 }
 ```
 
