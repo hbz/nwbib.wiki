@@ -65,8 +65,9 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
   }
 }
 ```
+### Gewichtung
 
-Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einzelnen Felder angepasst. Momentan wird das Label etwa doppelt soviel gewichtet wie das label der übergeordneten einheit, das wiederum doppelt soviel gewichtet ist wie die Aliasse. (Siehe die momentane [ElasticSearch-Indexing-Konfiguration](https://github.com/hbz/lobid-resources/blob/591e557416be78bf2b07f391478d1319176aaef9/src/main/java/org/lobid/resources/ElasticsearchIndexer.java#L208).)
+Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einzelnen Felder angepasst. Momentan wird das Label etwa doppelt so stark gewichtet wie das Label der übergeordneten Einheit, das wiederum doppelt so stark gewichtet ist wie die Aliasse (siehe die momentane [ElasticSearch-Indexing-Konfiguration](https://github.com/hbz/lobid-resources/blob/591e557416be78bf2b07f391478d1319176aaef9/src/main/java/org/lobid/resources/ElasticsearchIndexer.java#L208)).
 
 ## Ergebnis
 
