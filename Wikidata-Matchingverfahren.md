@@ -4,7 +4,7 @@ Um wie [hier](https://github.com/hbz/nwbib/wiki/Neukonzeption-der-Raumsystematik
 
 Im hbz wurde für das Matching folgendes Verfahren entwickelt:
 
-1. Alle Verwaltungseinheiten in NRW werden per SPARQL mit dieser [Query](http://tinyurl.com/y8rpexfm) aus Wikidata abgezogen. 
+1. Alle Verwaltungseinheiten in NRW werden per SPARQL mit [dieser Query](https://github.com/hbz/lobid-resources/blob/master/src/main/resources/getNwbibSubjectLocationsAsWikidataEntities.txt) aus Wikidata abgezogen. 
 2. Mit den Wikidata-Enträgen aus 1.) wird ein Elasticsearch-Index gebaut, in dem sich folgende Informationen wiederfinden: Wikidata-ID, Name und Aliasse des Eintrags (nur die deutschsprachigen), Geokoordinaten sowie der Name der übergeordneten Verwaltungseinheit. Ein Beispiel:
 ```json
 {
