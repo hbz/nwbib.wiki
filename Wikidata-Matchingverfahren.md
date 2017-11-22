@@ -98,7 +98,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 
 ### Fehlerarten
 
-Unter https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a finden sich 31 kommentierte Beispiele von Mismatches. Die Liste ist das Ergebnis einer Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende 4 Fälle unterscheiden:
+[Hier](https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a) finden sich 31 kommentierte Beispiele von Mismatches. Die Liste ist das Ergebnis einer Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende 4 Fälle unterscheiden:
 
 1. Der NWBib-Eintrag bezieht sich auf etwas, das keine Verwaltungseinheit (mehr) ist. Beispiele: "Wanne-Eickel" und "Höxter Corvey" (ehemalige Benediktinerabtei und Schloss) (17 Fälle)
 2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (11 Fälle) 
