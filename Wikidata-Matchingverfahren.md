@@ -79,7 +79,7 @@ Es gibt **2718 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=i
 
 1. Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
 2. Andere beziehen sich auf Ortsteile, die nicht in Wikidata vorhanden sind, z.B. "Ahlintel", "Raestrup".
-3. Wieder andere beziehen sich auf Ortschaften, die in Wikidata vorhanden sind, allerdings nicht so typisiert und mit "liegt in Verwaltungseinheit"-Information versehen, dass sie mit der oben genannten SPARQL-Query abgedeckt ist. Beispiel: ["Zwillbrock"](http://www.wikidata.org/entity/Q153919)
+3. Wieder andere beziehen sich auf Ortschaften, die in Wikidata vorhanden sind, allerdings nicht so typisiert und mit "liegt in Verwaltungseinheit"-Information versehen, dass sie mit der oben genannten SPARQL-Query abgedeckt ist. Beispiel: ["Zwillbrock"](http://www.wikidata.org/entity/Q153919), wo als Typ "Ortsteil" ergänzt werden müsste, damit es in den Geoindex kommt.
 
 ### Übersicht
 
