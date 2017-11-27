@@ -73,9 +73,9 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 ### Abdeckung
 
-Mit diesem Matchingverfahren und einem Mindestscore (von derzeit 0,4) wird von den 287.093 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) 284.375 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind über 99%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
+Mit diesem Matchingverfahren und einem Mindestscore (von derzeit 0,4) wird von den 287.531 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) 285.402 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind über 99%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
 
-Es gibt **2718 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (572 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Hier einige Gründe für das nicht stattgefundene Matching:
+Es gibt **2129 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (541 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Hier einige Gründe für das nicht stattgefundene Matching:
 
 1. Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
 2. Andere beziehen sich auf Ortsteile, die nicht in Wikidata vorhanden sind, z.B. "Ahlintel", "Raestrup".
@@ -87,10 +87,10 @@ Diese Übersicht basiert auf der oben genannten [CSV-Tabelle](http://stats.lobid
 
 |   | Score  | Anzahl Strings | Vorkommen in NWBib |
 |---|---|---|---|
-|   | <3  | 1312  | 9.988  |
-|   | 3-4  | 222 | 14.204  |
-|   | ≥4  | 5820  | 280.189|
-| **Summe**  |  |  7212 | 304.381  |
+|   | <3  | 1.150  | 6.113  |
+|   | 3-4  | 223 | 14.564  |
+|   | ≥4  | 5.888  | 286.613|
+| **Summe**  |  |  7261 | 307.290  |
 
 ### Bewertung
 
@@ -107,4 +107,3 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 1. Der NWBib-Eintrag bezieht sich auf etwas, das keine Verwaltungseinheit (mehr) ist. Beispiele: "Wanne-Eickel" und "Höxter Corvey" (ehemalige Benediktinerabtei und Schloss) (17 Fälle)
 2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (11 Fälle) 
 3. Der NWBib-Eintrag bezieht sich auf einen Ortsteil, der keinen Wikidata-Eintrag hat. Beispiel: "Rheine-Bentlage" (8 Fälle)
-5. Unklare Problematik . Ein Fall: "Menden (Rheinland)"
