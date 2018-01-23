@@ -51,15 +51,15 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
 
 ### Gewichtung
 
-Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einzelnen Felder angepasst. Momentan wird das Label etwa doppelt so stark gewichtet wie das Label der übergeordneten Einheit, das wiederum doppelt so stark gewichtet ist wie die Aliasse (siehe die momentane [ElasticSearch-Indexing-Konfiguration](https://github.com/hbz/lobid-resources/blob/591e557416be78bf2b07f391478d1319176aaef9/src/main/java/org/lobid/resources/ElasticsearchIndexer.java#L208)).
+Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einzelnen Felder angepasst. Momentan wird das Label etwa fünfmal so stark gewichtet wie variante Name, die wiederum doppelt so stark gewichtet sind wie das Label der übergeordneten Einheit (siehe die momentane [ElasticSearch-Indexing-Konfiguration](https://github.com/hbz/lobid-resources/blob/0f529501afa5e1aaf0fc3d4d7f0e53d3754bf698/src/main/java/org/lobid/resources/ElasticsearchIndexer.java#L215-L217)).
 
 ## Ergebnis
 
 ### Abdeckung
 
-Mit diesem Matchingverfahren und einem Mindestscore (von derzeit 0,4) wird von den 287.531 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) 285.402 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind über 99%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
+Mit diesem Matchingverfahren und einem Mindestscore wird von den ~287.531~ 289.247 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) ~285.402~ 282.946 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind ~über 99%~ knapp 98%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
 
-Es gibt **2129 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (541 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Hier einige Gründe für das nicht stattgefundene Matching:
+Es gibt **~2129~ 6301 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (~541~ 825 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Hier einige Gründe für das nicht stattgefundene Matching:
 
 1. Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
 2. Andere beziehen sich auf Ortsteile, die nicht in Wikidata vorhanden sind, z.B. "Ahlintel", "Raestrup".
