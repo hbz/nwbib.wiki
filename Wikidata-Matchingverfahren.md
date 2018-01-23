@@ -8,56 +8,38 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
 2. Mit den Wikidata-Enträgen aus 1.) wird ein Elasticsearch-Index gebaut, in dem sich folgende Informationen wiederfinden: Wikidata-ID, Name und Aliasse des Eintrags (nur die deutschsprachigen), Geokoordinaten sowie der Name der übergeordneten Verwaltungseinheit. Ein Beispiel:
 ```json
 {
-  "spatial":{
-    "type":"Location",
-    "id":"http://www.wikidata.org/entity/Q2899",
-    "label":"Mülheim an der Ruhr",
-    "geo":{
-      "lat":51.428333333333,
-      "lon":6.8788888888889
-    }
-  },
-  "aliases":[
-    {
-      "language":"de",
-      "value":"Mülheim/Ruhr"
-    }
-  ],
-  "locatedIn":{
-    "language":"de",
-    "value":"Regierungsbezirk Düsseldorf"
-  }
-}
-```
-3. Beim Aufbau des lobid-Indexes wird der Suchindex aus 2.) mit den Orts-Texteinträgen aus der NWBib abgefragt. Das erste Ergebnis wird – soweit es einen Score von > x hat – in die lobid Daten übernommen. Beispiel:
-```json
-{
   "hits":{
-    "total":48,
-    "max_score":3.2808776,
+    "total":106,
+    "max_score":14.317446,
     "hits":[
       {
-        "_id":"Q2899",
-        "_score":3.2808776,
+        "_index":"geo_nwbib-20171230-153011",
+        "_type":"wikidata-geo",
+        "_id":"Q897382",
+        "_score":14.317446,
         "_source":{
           "spatial":{
             "type":"Location",
-            "id":"http://www.wikidata.org/entity/Q2899",
-            "label":"Mülheim an der Ruhr",
+            "id":"http://www.wikidata.org/entity/Q897382",
+            "label":"Ehrenfeld",
             "geo":{
-              "lat":51.428333333333,
-              "lon":6.8788888888889
+              "lat":50.9464,
+              "lon":6.91833
             }
           },
           "aliases":[
             {
               "language":"de",
-              "value":"Mülheim/Ruhr"
+              "value":"Köln/Ehrenfeld"
+            },
+            {
+              "language":"de",
+              "value":"Köln-Ehrenfeld"
             }
           ],
           "locatedIn":{
             "language":"de",
-            "value":"Regierungsbezirk Düsseldorf"
+            "value":"Köln-Ehrenfeld"
           }
         }
       }
@@ -65,6 +47,8 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
   }
 }
 ```
+3. Beim Aufbau des lobid-Indexes wird der Suchindex aus 2.) mit den Orts-Texteinträgen aus der NWBib abgefragt. Das erste Ergebnis wird – soweit es einen Score von > x hat – in die lobid Daten übernommen.
+
 ### Gewichtung
 
 Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einzelnen Felder angepasst. Momentan wird das Label etwa doppelt so stark gewichtet wie das Label der übergeordneten Einheit, das wiederum doppelt so stark gewichtet ist wie die Aliasse (siehe die momentane [ElasticSearch-Indexing-Konfiguration](https://github.com/hbz/lobid-resources/blob/591e557416be78bf2b07f391478d1319176aaef9/src/main/java/org/lobid/resources/ElasticsearchIndexer.java#L208)).
