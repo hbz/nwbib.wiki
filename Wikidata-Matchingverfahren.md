@@ -71,7 +71,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 
 ### Fehlerarten
 
-[#### Stadtbezirke
+#### Stadtbezirke
 
 - Duisburg-Hamborn -> https://www.wikidata.org/wiki/Q512233
 - Dotmund-Nord -> https://www.wikidata.org/wiki/Q2326748
