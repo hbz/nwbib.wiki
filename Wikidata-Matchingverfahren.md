@@ -57,28 +57,13 @@ Bei der schrittweisen Verbesserung des Verfahrens wurde die Gewichtung der einze
 
 ### Abdeckung
 
-Mit diesem Matchingverfahren und einem Mindestscore wird von den ~287.531~ 289.358 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) ~285.402~ 285.924 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind ~über 99%~ knapp 99%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
+Mit diesem Matchingverfahren und einem Mindestscore wird von den 289.607 [NWBib-Titeln mit coverage-Feld](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage) 287.242 Titeln ein [Wikidata-Eintrag zugeordnet](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+_exists_%3Aspatial), das sind über 99%. Die Matchings sind dokumentiert in einer [CSV-Datei](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv), die alle gematchten Strings, deren Vorkommen in den Daten, die gematchtete QID und den Score enthält.
 
-Es gibt **~2129~ 3434 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (~541~ 1037 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Hier einige Gründe für das nicht stattgefundene Matching:
-
-1. Viele der Textstrings aus dem oberen Teil der Liste beziehen sich auf Abteien/Klöster und Schlösser, weshalb es nur richtig ist, dass kein Matching stattfindet.
-2. Andere beziehen sich auf Ortsteile, die nicht in Wikidata vorhanden sind, z.B. "Ahlintel", "Raestrup".
-3. Wieder andere beziehen sich auf Ortschaften, die in Wikidata vorhanden sind, allerdings nicht so typisiert und mit "liegt in Verwaltungseinheit"-Information versehen, dass sie mit der oben genannten SPARQL-Query abgedeckt ist. Beispiel: ["Zwillbrock"](http://www.wikidata.org/entity/Q153919), wo als Typ "Ortsteil" ergänzt werden müsste, damit es in den Geoindex kommt.
-
-### Übersicht
-
-Diese Übersicht basiert auf der oben genannten [CSV-Tabelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv).
-
-|   | Score  | Anzahl Strings | Vorkommen in NWBib |
-|---|---|---|---|
-|   | <3  | 1.150  | 6.113  |
-|   | 3-4  | 223 | 14.564  |
-|   | ≥4  | 5.888  | 286.613|
-| **Summe**  |  |  7261 | 307.290  |
+Es gibt 2365 [Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+_exists_%3Aspatial)** (1014 Textstrings). [Hier](https://gist.github.com/acka47/6f920f8852a2561553466b783c43915d) eine Liste der nicht gematchten Textstrings nach der Häufigkeit ihres Vorkommens in NWBib-Titeln sortiert. Die Ursache von Nicht-Matchings ist zumeist, dass die entsprechende Einheit nicht (mehr) eine von den administrativen Einheiten ist, die für das Matching von Wikidata geholt werden (Regierungsbezirk, Landkreis, kreisfreie Stadt, Gemeinde, Ortsteil, Stadtteil von Düsseldorf oder Köln) oder dass es schlicht keinen entsprechenden Wikidata-Eintrag gibt. Unten gibt es eine strukturierte Übersicht über die Ursachen für ein nicht erfolgtes Matching.
 
 ### Bewertung
 
-Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass Matchings mit einem Score >4 automatisiert übernommen werden können. Eine Ausnahme sind Landkreise, wo aufgrund unseres Matchingverfahrens derzeit die Ortschaft bevorzugt wird, die denselben Namen wie der Kreis hat (z.B. "Landkreis Euskirchen"). Wir arbeiten an einer Lösung (siehe das entsprechende [Ticket](https://github.com/hbz/lobid-resources/issues/627)).
+Die Ergebnisse sind zu einem großen Teil sehr zufriedenstellend. Wir gehen davon aus, dass die meisten Matchings automatisiert übernommen werden können. Eine Ausnahme sind Landkreise, wo aufgrund unseres Matchingverfahrens derzeit die Ortschaft bevorzugt wird, die denselben Namen wie der Kreis hat (z.B. "Landkreis Euskirchen"). Wir arbeiten an einer Lösung (siehe das entsprechende [Ticket](https://github.com/hbz/lobid-resources/issues/627)).
 
 Wir haben alle Matchings von Strings mit einem Vorkommnis in NWBib-Titeln von ≥20 überprüft. Derzeit ist der höchste Score eines nicht (ganz) korrekten Matchings – die genannte Landkreisproblematik ausgenommen – 3,88. Das Problem ist hier aber nicht das Verfahren, sondern dass es schlicht keinen vollständig zum String passenden Eintrag in Wikidata gibt. (In diesem Fall wurde "Köln-Süd" auf [Altstadt-Süd, Köln](https://www.wikidata.org/wiki/Q3007) gematcht, was ja nicht unbedingt falsch ist. Es gibt einfach keine Verwaltungseinheit names "Köln-Süd", weshalb der Match eigentlich besser nicht sein kann.) 
 
@@ -86,8 +71,98 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 
 ### Fehlerarten
 
-[Hier](https://gist.github.com/acka47/0b43b5a382d313412235124003480a6a) finden sich 31 kommentierte Beispiele von Mismatches. Die Liste ist das Ergebnis einer Begutachtung aller Matchings mit einem Score <4 und einem mindestens zwanzigfachen Vorkommen der gematchten Strings in der NWBib. Bei den inkorrekten Matchings lassen sich folgende 4 Fälle unterscheiden:
+[#### Stadtbezirke
 
-1. Der NWBib-Eintrag bezieht sich auf etwas, das keine Verwaltungseinheit (mehr) ist. Beispiele: "Wanne-Eickel" und "Höxter Corvey" (ehemalige Benediktinerabtei und Schloss) (17 Fälle)
-2. Der NWBib-Eintrag bezieht sich auf Stadtbezirke, die als einzige Verwaltungseinheiten nicht aus Wikidata zum Matching herangezogen werden, da sie eigentlich in der NWBib nicht zur Ortsverschlagwortung genutzt werden. Beispiel: "Bonn Bad Godesberg" (11 Fälle) 
-3. Der NWBib-Eintrag bezieht sich auf einen Ortsteil, der keinen Wikidata-Eintrag hat. Beispiel: "Rheine-Bentlage" (8 Fälle)
+- Duisburg-Hamborn -> https://www.wikidata.org/wiki/Q512233
+- Dotmund-Nord -> https://www.wikidata.org/wiki/Q2326748
+- Uentrop <Hamm, Westfalen> -> https://www.wikidata.org/wiki/Q1573617
+- (Aachen-)Laurensberg -> https://www.wikidata.org/wiki/Q1808050
+- DUisburg-Walsum -> https://www.wikidata.org/wiki/Q449632
+- Velbert-Neviges -> https://www.wikidata.org/wiki/Q1982226
+- Aachen-Haaren -> https://www.wikidata.org/wiki/Q1566490
+- Aachen-Eilendorf
+
+#### Klöster
+
+- "Graefenthal <Goch>" und "Goch-Gräfenthal"
+"-> https://www.wikidata.org/wiki/Q876087
+- Rees-Schledenhorst -> https://www.wikidata.org/wiki/Q1775996
+
+#### Burgen & Schlösser
+
+- Weilerswist-Vernich -> https://www.wikidata.org/wiki/Q1012061
+- Groß Vernich -> https://www.wikidata.org/wiki/Q1012061
+- Aspel, Rees -> https://de.wikipedia.org/wiki/Haus_Aspel
+- Rüthen-Körtlinghausen -> https://www.wikidata.org/wiki/Q1595804
+- Reuschenberg <Elsdorf, Erftkreis> -> https://www.wikidata.org/wiki/Q15790363
+
+#### Bauernschaften
+
+- Tungerloh-Pröbsting -> Bauernschaft, siehe https://www.wikidata.org/wiki/Q43161685
+- Ostendorf <Horstmar> -> https://www.wikidata.org/wiki/Q20181706
+- Gescher-Estern -> https://www.wikidata.org/wiki/Q43161686
+- Höven <Rosendahl, Coesfeld> -> https://www.wikidata.org/wiki/Q1579537
+
+#### Wohnplätze
+
+- Erkrath-Neandertal -> https://www.wikidata.org/wiki/Q47012158
+
+#### Stadtviertel
+
+- Moosfelde -> https://www.wikidata.org/wiki/Q18629264
+
+#### Sonstiges
+
+- "Engelskirchen-Braunswerth" -> Villa, siehe https://www.wikidata.org/wiki/Q15852896
+- Köln-Michaelshoven -> Diakonie, siehe https://www.wikidata.org/wiki/Q1208265
+- Wuppertal-Burgholz ->  Wald: https://www.wikidata.org/wiki/Q1355524
+- Halle-Tatenhausen -> Wald/Naturschutzgebiet: https://www.wikidata.org/wiki/Q2395497
+- Viersen-Johannistal -> Klinik: https://de.wikipedia.org/wiki/Heil-_und_Pflegeanstalt_S%C3%BCchteln-Johannistal_%E2%80%93_Abteilung_Waldniel
+- Solingen-Rupelrath -> Pfarre/Kapelle: https://www.wikidata.org/wiki/Q1566786
+- Wülfrath-Oberdüssel -> Gemarkung: https://www.wikidata.org/wiki/Q2123445
+
+#### Kein Wikidata-Eintrag
+
+- Ennepetal-Milspe
+- Gladbeck-Butendorf
+- "Sevelen <Issum>" und "Issum-Sevelen" (Issum ist vorhanden: https://www.wikidata.org/wiki/Q243337)
+- Sennelager-Thune (Sennelager gibt es: https://www.wikidata.org/wiki/Q883649)
+- Mönchengladbach-Hermges
+- Heid <Wenden, Olpe>
+- Hagen-Nahmer
+- "Arrode <Werther, Westfalen>" bzw. "Werther-Arrode"
+- Kirchlinde <Arnsberg>
+- Heiligenhaus-Hofermühle
+- Remscheid-Bliedinghausen
+- Köln-Hohenlind
+- Feldhausen <Westfalen>
+- Ahle <Heek>
+- Spork <Bocholt, Borken, Borken>
+- Rahm <Kerken>
+- Müssingen <Everswinkel>
+- Mönchengladbach-Geistenbeck
+- Hagen-Halden
+- Gerlingen <Wenden, Olpe>
+- Esbeck <Lippstadt>
+- Barendorf <Iserlohn>
+- Anröchte-Klieve
+- Wunderthausen-Diedenshausen <Berleburg> (Für Wunderthausen und Diedenshausen existieren separate Einträge)
+- Stockum <Coesfeld>
+- Soest-Ardey
+- Recklinghausen-Hillen
+- Münster-Gittrup
+- Köln-Severinsviertel
+- Herscheid-Kiesbert
+- Hagen-Oege
+
+#### Historische Einheit aus Preußen
+
+- (Land)kreis Solingen -> https://www.wikidata.org/wiki/Q1803464
+- Kreis Hamm <Westfalen> -> https://www.wikidata.org/wiki/Q1604680
+
+#### ?
+- Kamp <Düsseldorf>
+- Hamm-Nord -> vielleicht "Hamm-Norden" (https://www.wikidata.org/wiki/Q19687910)?
+- Hagen-Kabel
+- Bonn- Bad Honnef
+- Grevenbroich-Welchenberg (ist Berg, Pfarrei, Kloster, Kinderheim...)
