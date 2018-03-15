@@ -17,8 +17,8 @@ Um wie [hier](https://github.com/hbz/nwbib/wiki/Neukonzeption-der-Raumsystematik
 | 28 | Eifel | [2715](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n28) | [688](http://lobid.org/resources/search?q=coverage%3A%22%7C+28%22) |"Nordeifel" (389), "Hohes Venn" (130), "Monschauer Land" (76), "Rureifel" (52), "Kalkeifel (33), "Mechernicher Voreifel" (13), "Kalterherberg" (1), Eifel" (1) |
 | 24 | Niederrhein-Gebiet | [6333](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n24) | [1259](http://lobid.org/resources/search?q=coverage%3A%22%7C+24%22) | [hier](https://gist.github.com/acka47/457bfea37a445f9fdbac28a314aa92e6)
 | 14 | Sauerland | [3173](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n14) | [512](http://lobid.org/resources/search?q=coverage%3A%22%7C+14%22) | [hier](https://gist.github.com/acka47/1c1cce195b9a136bd835a32a49747ffa) |
-| 12 | Weserbergland | [1850](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n12) | [1469](http://lobid.org/resources/search?q=coverage%3A%22%7C+12%22) |
-| 10 | Westfälische Bucht | [4521](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n10) | [4313](http://lobid.org/resources/search?q=coverage%3A%22%7C+10%22) |
+| 12 | Weserbergland | [1850](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n12) | [1469](http://lobid.org/resources/search?q=coverage%3A%22%7C+12%22) | [hier](https://gist.github.com/acka47/44c3dadf6279540cccfa5c63065ab3fc) |
+| 10 | Westfälische Bucht | [4521](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n10) | [4313](http://lobid.org/resources/search?q=coverage%3A%22%7C+10%22) | [hier](https://gist.github.com/acka47/d76c0f043cb287f7c37e580dd85e3cac)
 
 ## Das Matching-Verfahren
 
