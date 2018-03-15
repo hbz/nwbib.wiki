@@ -2,6 +2,8 @@ Um wie [hier](https://github.com/hbz/nwbib/wiki/Neukonzeption-der-Raumsystematik
 
 # Übersicht: Textstrings nach Notation
 
+Die folgende Übersicht stellt dar, zu welchen Notationen es überhaupt GSW gibt, wieviele das jeweils sind und welche distinkten Strings (GSW) vergeben sind.
+
 | Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings |
 |---|---|---|---|---|
 | 99 | Städte, Kreisfreie Städte, Gemeinden, Ortsteile plus teilweise Stadtbezirke und (leider auch andere wie z.B. Klöster etc.) | 276139 | [276139](http://lobid.org/resources/search?q=coverage%3A%22%7C+99%22) | [hier](https://gist.github.com/acka47/90f6a0022ff8b22deafa4b19235f7d76) |
