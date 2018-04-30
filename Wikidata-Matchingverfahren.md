@@ -95,14 +95,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 
 #### Stadtbezirke
 
-- Duisburg-Hamborn -> https://www.wikidata.org/wiki/Q512233
 - Dotmund-Nord -> https://www.wikidata.org/wiki/Q2326748
-- Uentrop <Hamm, Westfalen> -> https://www.wikidata.org/wiki/Q1573617
-- (Aachen-)Laurensberg -> https://www.wikidata.org/wiki/Q1808050
-- DUisburg-Walsum -> https://www.wikidata.org/wiki/Q449632
-- Velbert-Neviges -> https://www.wikidata.org/wiki/Q1982226
-- Aachen-Haaren -> https://www.wikidata.org/wiki/Q1566490
-- Aachen-Eilendorf
 
 #### Klöster
 
