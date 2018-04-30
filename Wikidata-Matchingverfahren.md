@@ -183,6 +183,10 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 - Kreis Hamm <Westfalen> -> https://www.wikidata.org/wiki/Q1604680
 - (Land)kreis Düsseldorf -> https://www.wikidata.org/wiki/Q1803134
 - Kreis Wipperfürth -> https://www.wikidata.org/wiki/Q1342922
+- Kreis Mülheim an der Ruhr -> https://www.wikidata.org/wiki/Q1123568
+- Kreis Ruhrort -> https://www.wikidata.org/wiki/Q1787485
+- Kreis Waldbröl -> https://www.wikidata.org/wiki/Q1787562
+- Kreis Gummersbach -> https://www.wikidata.org/wiki/Q1787322
 
 #### ?
 - Kamp <Düsseldorf>
