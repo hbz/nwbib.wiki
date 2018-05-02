@@ -101,6 +101,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
    - Wuppertal Ronsdorf
    - Wuppertal-Cronenberg
 - Remscheid-Lennep -> https://www.wikidata.org/wiki/Q486577
+- Bonn-Beuel
 
 #### Klöster
 
