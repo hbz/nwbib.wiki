@@ -106,6 +106,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
    - Bonn-Beuel
    - Bonn-Bad Godesberg
    - ...
+- Stadtbezirke von Velbert (außer Neviges)
 
 #### Klöster
 
