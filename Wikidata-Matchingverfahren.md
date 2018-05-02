@@ -100,6 +100,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
    - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit auf https://www.wikidata.org/wiki/Q15111940
    - Wuppertal Ronsdorf
    - Wuppertal-Cronenberg
+- Remscheid-Lennep -> https://www.wikidata.org/wiki/Q486577
 
 #### Klöster
 
