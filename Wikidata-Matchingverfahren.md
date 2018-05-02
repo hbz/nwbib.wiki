@@ -96,6 +96,10 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 #### Stadtbezirke
 
 - Dotmund-Nord -> https://www.wikidata.org/wiki/Q2326748
+- Stadtbezirke von Wuppertal
+   - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit auf https://www.wikidata.org/wiki/Q15111940
+   - Wuppertal Ronsdorf
+   - Wuppertal-Cronenberg
 
 #### Klöster
 
