@@ -180,6 +180,7 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 - Kreis Ruhrort -> https://www.wikidata.org/wiki/Q1787485
 - Kreis Waldbröl -> https://www.wikidata.org/wiki/Q1787562
 - Kreis Gummersbach -> https://www.wikidata.org/wiki/Q1787322
+- Kreis Düsseldorf -> https://www.wikidata.org/wiki/Q1803134
 
 #### ?
 - Kamp <Düsseldorf>
