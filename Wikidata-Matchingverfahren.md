@@ -27,27 +27,29 @@ Die folgende Übersicht stellt dar, zu welchen Notationen es überhaupt GSW gibt
 Im hbz wurde für das Matching folgendes Verfahren entwickelt:
 
 1. Alle Verwaltungseinheiten in NRW werden per SPARQL mit [dieser Query](https://github.com/hbz/lobid-resources/blob/master/src/main/resources/getNwbibSubjectLocationsAsWikidataEntities.sparql) aus Wikidata abgezogen. 
-2. Mit den Wikidata-Enträgen aus 1.) wird ein Elasticsearch-Index gebaut, in dem sich folgende Informationen wiederfinden: Wikidata-ID, Name und Aliasse des Eintrags (nur die deutschsprachigen), Geokoordinaten sowie der Name der übergeordneten Verwaltungseinheit. Ein Beispiel:
+2. Mit den Wikidata-Enträgen aus 1.) wird ein Elasticsearch-Index gebaut, in dem sich folgende Informationen wiederfinden: Wikidata-ID, Typ, Name und Aliasse des Eintrags (nur die deutschsprachigen), Geokoordinaten sowie der Name der übergeordneten Verwaltungseinheit. Ein Beispiel:
 ```json
 {
   "hits":{
-    "total":106,
-    "max_score":14.317446,
+    "total":1,
+    "max_score":6.1295004,
     "hits":[
       {
-        "_index":"geo_nwbib-20171230-153011",
+        "_index":"geo_nwbib-20180626-0909",
         "_type":"wikidata-geo",
         "_id":"Q897382",
-        "_score":14.317446,
+        "_score":6.1295004,
         "_source":{
           "spatial":{
-            "type":"Location",
             "id":"http://www.wikidata.org/entity/Q897382",
             "label":"Ehrenfeld",
             "geo":{
               "lat":50.9464,
               "lon":6.91833
-            }
+            },
+            "type":[
+              "http://www.wikidata.org/entity/Q15632166"
+            ]
           },
           "aliases":[
             {
@@ -69,7 +71,7 @@ Im hbz wurde für das Matching folgendes Verfahren entwickelt:
   }
 }
 ```
-3. Beim Aufbau des lobid-Indexes wird der Suchindex aus 2.) mit den Orts-Texteinträgen aus der NWBib abgefragt. Das erste Ergebnis wird – soweit es einen Score von > x hat – in die lobid Daten übernommen.
+3. Beim Aufbau des lobid-Indexes wird der Suchindex aus 2.) mit den Orts-Texteinträgen aus der NWBib abgefragt, wobei die Suche für eine bestimmte Notation auf einen oder mehrere Wikidata-Klassen beschränkt wird (siehe https://git.io/fNsLq). Das erste Ergebnis wird – soweit es einen Score von > x hat – in die lobid Daten übernommen.
 
 ### Gewichtung
 
