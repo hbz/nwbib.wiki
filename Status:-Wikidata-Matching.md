@@ -2,7 +2,7 @@
 
 Die folgende Übersicht stellt dar, zu welchen Notationen es überhaupt GSW gibt, wieviele das jeweils sind (Stand: März 2018) und welche distinkten Strings (GSW) vergeben sind.
 
-Die Angabe "a" oder "m" in der letzten Spalte gibt an, ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
+In der letzten Spalte wird angegeben, ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
 
 | Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Die Angabe "a" oder "m" in der letzten Spalte gibt an, ob die GSW automatisch ("
 
 # Automatisches Matching
 
-Alle Notationen, die [hier](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren#%C3%9Cbersicht-textstrings-nach-notation) mit einem "a" in der letzten Spalte versehen sind, werden automatisch gematcht.
+GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren ist [hier](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren) beschrieben.
 
 Ergebnis:
 
