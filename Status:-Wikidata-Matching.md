@@ -23,7 +23,7 @@
 
 # Kurze Handreichung zur Suche nach GSW und Wikidata-Links in lobid-resources
 
-Zur eigenständigen Analyse von einzelnen Matchings, kann ohne Probleme lobid-resources verwendet werden. Einfach die jeweilige Suchanfrage im Suchfeld unter [https://lobid.org/resources](https://lobid.org/resources) eingeben.
+Zunächst sollen hier kurz die notwendigen Kenntnisse vermittelt werden, um selbst ein wenig die der NWBib zugrundeliegenden lobid-Daten abfragen und untersuchen zu können. Zur eigenständigen Analyse kann einfach die jeweilige Suchanfrage im lobid-resources-Suchfeld unter [https://lobid.org/resources](https://lobid.org/resources) eingegeben werden.
 
 ## Suche nach Titeln mit einem bestimmten GSW
 
