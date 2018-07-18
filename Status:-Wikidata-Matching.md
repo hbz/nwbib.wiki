@@ -1,8 +1,11 @@
 # Übersicht: Textstrings nach Notation
 
-Die folgende Übersicht stellt dar, zu welchen Notationen es überhaupt GSW gibt, wieviele das jeweils sind (Stand: März 2018) und welche distinkten Strings (GSW) vergeben sind.
+Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "gliedernde Schlagwörter" (GSW) vergeben werden. Sie gibt folgende Informationen (Stand: März 2018):
 
-In der letzten Spalte wird angegeben, ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
+- wie viele Titel sind mit der jeweiligen Notation versehen ("# Titel mit Notation")
+- wieviele Titel die Notation *und* ein GSW besitzen ("# Titel mit zusätzlicher GSW")
+- welche distinkten Strings als GSW vergeben sind ("enthaltene Textstrings").
+- ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
 
 | Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m |
 |---|---|---|---|---|---|
