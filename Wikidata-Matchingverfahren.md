@@ -97,23 +97,21 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 
 #### Stadtbezirke
 
-- Dotmund-Nord -> https://www.wikidata.org/wiki/Q2326748
 - Stadtbezirke von Wuppertal
-   - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit auf https://www.wikidata.org/wiki/Q15111940
-   - Wuppertal Ronsdorf
-   - Wuppertal-Cronenberg
+   - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit gematcht auf http://www.wikidata.org/entity/Q15110959
+   - Wuppertal-Ronsdorf, derzeit http://www.wikidata.org/entity/Q15111937
+   - Wuppertal-Cronenberg, derzeit http://www.wikidata.org/entity/Q1140913
    - ...
-- Remscheid-Lennep -> https://www.wikidata.org/wiki/Q486577
-- Stadtbezirke vo Bonn
-   - Bonn-Beuel
-   - Bonn-Bad Godesberg
+- Remscheid-Lennep -> http://www.wikidata.org/entity/Q18923118
+- Stadtbezirke von Bonn
+   - Bonn-Beuel, derzeit http://www.wikidata.org/entity/Q2130101
+   - Bonn-Bad Godesberg, derzeit http://www.wikidata.org/entity/Q1279445
    - ...
 - Stadtbezirke von Velbert (außer Neviges)
 
 #### Klöster
 
 - "Graefenthal <Goch>" und "Goch-Gräfenthal"
-"-> https://www.wikidata.org/wiki/Q876087
 - Rees-Schledenhorst -> https://www.wikidata.org/wiki/Q1775996
 
 #### Burgen & Schlösser
@@ -124,20 +122,10 @@ Das heißt, dass ein niedriger Matchingscore Hinweis auf Strings sein kann, zu d
 - Rüthen-Körtlinghausen -> https://www.wikidata.org/wiki/Q1595804
 - Reuschenberg <Elsdorf, Erftkreis> -> https://www.wikidata.org/wiki/Q15790363
 
-#### Bauernschaften
-
-- Tungerloh-Pröbsting -> Bauernschaft, siehe https://www.wikidata.org/wiki/Q43161685
-- Ostendorf <Horstmar> -> https://www.wikidata.org/wiki/Q20181706
-- Gescher-Estern -> https://www.wikidata.org/wiki/Q43161686
-- Höven <Rosendahl, Coesfeld> -> https://www.wikidata.org/wiki/Q1579537
 
 #### Wohnplätze
 
 - Erkrath-Neandertal -> https://www.wikidata.org/wiki/Q47012158
-
-#### Stadtviertel
-
-- Moosfelde -> https://www.wikidata.org/wiki/Q18629264
 
 #### Sonstiges
 
