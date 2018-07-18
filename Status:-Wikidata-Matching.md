@@ -1,5 +1,23 @@
 # Inhalt
 
+**Table of Contents**
+- [Übersicht: Textstrings nach Notation](#ubersicht-textstrings-nach-notation)
+- [Kein Matching ("n")](#kein-matching-n)
+- [Manuelles Matching ("m")](#manuelles-matching-m)
+- [Automatisches Matching ("a")](#automatisches-matching-a)
+  - [Ergebnis (Stand 17.07.2018)](#ergebnis-stand-17072018)
+    - [Erfolgreiches Matching](#erfolgreiches-matching)
+    - [Kein Matching erfolgt](#kein-matching-erfolgt)
+  - [Qualität des automatischen Matchings](#qualitat-des-automatischen-matchings)
+    - [Fehlerursachen](#fehlerursachen)
+      - [Stadtbezirke](#stadtbezirke)
+      - [Klöster](#kloster)
+      - [Burgen & Schlösser](#burgen-schlosser)
+      - [Bauernschaften](#bauernschaften)
+      - [Wohnplätze etc.](#wohnplatze-etc)
+      - [Kein Wikidata-Eintrag](#kein-wikidata-eintrag)
+      - [Sonstige Nicht-Matches](#sonstige-nicht-matches)
+
 
 # Übersicht: Textstrings nach Notation
 
