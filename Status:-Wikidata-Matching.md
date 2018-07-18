@@ -7,6 +7,8 @@ Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "
 - welche distinkten Strings als GSW vergeben sind ("enthaltene Textstrings").
 - ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
 
+Die Informationen sind jeweils mit Links zu den jeweiligen Titeln bzw. einer Liste der GSW versehen.
+
 | Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m |
 |---|---|---|---|---|---|
 | 99 | Städte, Kreisfreie Städte, Gemeinden, Ortsteile plus teilweise Stadtbezirke und (leider auch andere wie z.B. Klöster etc.) | 276139 | [276139](http://lobid.org/resources/search?q=coverage%3A%22%7C+99%22) | [hier](https://gist.github.com/acka47/90f6a0022ff8b22deafa4b19235f7d76) | a |
