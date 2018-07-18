@@ -21,6 +21,50 @@
   - [Offene Fragen](#offene-fragen)
   - [Verfahrensvorschlag](#verfahrensvorschlag)
 
+# Kurze Handreichung zur Suche nach GSW und Wikidata-Links in lobid-resources
+
+Zur eigenständigen Analyse von einzelnen Matchings, kann ohne Probleme lobid-resources verwendet werden. Einfach die jeweilige Suchanfrage im Suchfeld unter [https://lobid.org/resources](https://lobid.org/resources) eingeben.
+
+## Suche nach Titeln mit einem bestimmten GSW
+
+GSW stehen im Feld `coverage` zusammen mit der Notation, zu der sie vergeben wurden. Siehe z. B. das JSON des Titels [HT016002058](https://lobid.org/resources/HT016002058.json) (zur besseren Ansicht von JSON im Browser empfiehlt sich die Installation einer Browser Extension wie [JSONView](https://addons.mozilla.org/de/firefox/addon/jsonview/) für Firefox oder [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa) für Chrome):
+
+```json
+{
+  "id":"http://lobid.org/resources/HT016002058#!",
+  "coverage":[
+    "Graefenthal <Goch> | 99"
+  ]
+}
+```
+Die Suche nach allen Titeln mit einem bestimmten GSW sollte somit über das Feld `coverage` mit einer Phrasensuche erfolgen, z.B. [`coverage:"Graefenthal <Goch>"`](https://lobid.org/resources/search?q=coverage:"Graefenthal+<Goch>").
+
+## Ansicht des verlinkten Wikidata-Eintrags
+
+Momentan zeigen wir die Wikidata-Verlinkung nicht im HTML an, so dass dafür im JSON nachgeschaut werden muss, und zwar unter dem Feld `spatial`, wo man im Feld 'label' die Vorzugsbezeichnung und unter `id` die URI des Wikidata-Eintrags findet. Siehe z.B. [HT017710082](https://lobid.org/resources/HT017710082.json):
+
+```json
+{
+  "id":"http://lobid.org/resources/HT017710082#!",
+  "spatial":[
+    {
+      "id":"http://www.wikidata.org/entity/Q6916",
+      "label":"Herzogenrath",
+      "geo":{
+        "lat":50.866666666667,
+        "lon":6.1
+      },
+      "type":[
+        "http://www.wikidata.org/entity/Q54935786",
+        "http://www.wikidata.org/entity/Q262166"
+      ]
+    }
+  ]
+}
+```
+
+**Anmerkung:** lobid-resources beinhaltet die ganzen hbz-Verbunddaten. Allerdings finden sich die Informationen zu GSW und verlinkten Orten in Wikidata (i.e. die Felder `coverage` und `spatial`) nur bei NWBib-Titeln , so dass eine entsprechende Anfrage nicht einmal auf das NWBib-Set eingeschränkt werden muss.
+
 # Übersicht: Textstrings nach Notation
 
 Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "gliedernde Schlagwörter" (GSW) vergeben werden. Sie gibt folgende Informationen (Stand: März 2018):
