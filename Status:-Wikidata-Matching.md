@@ -190,6 +190,8 @@ Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es 
 
 ## Verfahrensvorschlag
 
-Sollten auf einen Schlag möglichst alle GSW durch QIDs ersetzt werden, müssten wir a) das manuelle Matching umsetzen und b) Nicht- und Falsch-Matchings bei der automatisierten Variante minimieren, d.h. konkret neue Wikidata-Artikel anlegen sowie GSW in Aleph bereinigen. (Frau Niemann hat hier bereits einige Arbeit für Westfalen geleistet.)
+Es sollten möglichst alle GSW durch QIDs ersetzt werden, um das Projekt abzuschließen und nicht noch länger hinzuziehen. Folgende Aufgaben müssten erledigt werden:
 
-Das hbz kann regelmäßig Statistiken liefern, um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann. 
+- hbz: Umsetzen des manuellen Matchings, mit vorheriger Kontrolle der Vorschläge unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff
+- NWBib-Redaktion: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. (Frau Niemann hat hier bereits einige Arbeit für Westfalen geleistet.)
+- hbz: Um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann, sollten regelmäßig aktualisierte Statistiken zu Nicht- und Falschmatchings geliefert werden.
