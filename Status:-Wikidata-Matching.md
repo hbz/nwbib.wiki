@@ -72,7 +72,7 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ### Kein Matching erfolgt
 
-Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3).
+Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3), von denen 378 nur einmal in der NWBib vorkommen.
 
 ## Qualität des erfolgten Matchings
 
@@ -186,12 +186,12 @@ Für das Erreichen des Ziels müssen technisch folgende Dinge umgesetzt werden:
 
 ## Offene Fragen
 
-Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es muss geklärt werden, wie mit GSW - anderer Notationen umgegangen werden soll.
+- Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es muss geklärt werden, wie mit GSW - anderer Notationen umgegangen werden soll.
 
 ## Verfahrensvorschlag
 
 Es sollten möglichst alle GSW durch QIDs ersetzt werden, um das Projekt abzuschließen und nicht noch länger hinzuziehen. Folgende Aufgaben müssten erledigt werden:
 
-- hbz: Umsetzen des manuellen Matchings, mit vorheriger Kontrolle der Vorschläge unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff
-- NWBib-Redaktion: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. (Frau Niemann hat hier bereits einige Arbeit für Westfalen geleistet.) Eine umfangreiche aber nicht umfassende Liste von Problemen ist im Abschnitt [Fehlerursachen](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching#fehlerursachen) zu finden.
-- hbz: Um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann, sollten regelmäßig aktualisierte Statistiken zu Nicht- und Falschmatchings geliefert werden.
+- *hbz*: Umsetzen des manuellen Matchings, mit vorheriger Kontrolle der Vorschläge unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff durch die NWBbi-Redaktion.
+- *NWBib-Redaktion*: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren, müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. (Frau Niemann hat hier bereits einige Arbeit für Westfalen geleistet.) Eine umfangreiche aber nicht umfassende Liste von Problemen ist im Abschnitt [Fehlerursachen](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching#fehlerursachen) zu finden. Wie gesagt gibt es [378 GSW, die nicht auf einen Wikidata-Eintrag gematcht werden konnten und nur ein einziges Mal in der NWBib vorkommen](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3#file-not-matched-coverage-txt-L274-L651). Es sollte überlegt werden, ob diese der Einfachheit halber gelöscht werden bzw. durch andere GSW ersetzt werden, die häufiger vorkommen.
+- *hbz*: Um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann, sollten regelmäßig aktualisierte Statistiken zu Nicht- und Falschmatchings geliefert werden.
