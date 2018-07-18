@@ -63,7 +63,16 @@ Momentan zeigen wir die Wikidata-Verlinkung nicht im HTML an, so dass dafür im 
 }
 ```
 
+-----
+
 **Anmerkung:** lobid-resources beinhaltet die ganzen hbz-Verbunddaten. Allerdings finden sich die Informationen zu GSW und verlinkten Orten in Wikidata (i.e. die Felder `coverage` und `spatial`) nur bei NWBib-Titeln , so dass eine entsprechende Anfrage nicht einmal auf das NWBib-Set eingeschränkt werden muss. Falls für andere Anfragen eine solche Einschränkung nötig ist, sieht diese wie folgt aus: [`inCollection.id:"http://lobid.org/resources/HT014176012#!"`](https://lobid.org/resources/search?q=inCollection.id%3A%22https://lobid.org/resources/search?q=inCollection.id:%22http://lobid.org/resources/HT014176012#!%22). Zum vertieften Verständnis der Abfragemöglichkeiten von JSON-Daten in Elasticsearch siehe auch den Beitrag zu lobid-gnd ["Formulierung komplexer Suchanfragen"](http://blog.lobid.org/2018/07/06/lobid-gnd-queries.html).
+
+-----
+
+## Suche nach Titeln mit fehlender Wikidata-Verlinkung
+
+Es lassen sich recht komplexe Anfragen mit lobid-resources generieren, z.B. nach allen Titel in der NWBib  mit GSW zu den Notationen 35, 36,96, 97 oder 99 aber ohne Wikidata-Verlinkung. Hier kommt uns die `_exists_`-Abfrage zur Hilfe:
+[`inCollection.id:"http://lobid.org/resources/HT014176012#!" AND coverage:(99 OR 97 OR 96 OR 36 OR 35) AND NOT _exists_:spatial`](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial)
 
 # Übersicht: Textstrings nach Notation
 
