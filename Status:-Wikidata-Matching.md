@@ -5,11 +5,11 @@ Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "
 - wie viele Titel sind mit der jeweiligen Notation versehen ("# Titel mit Notation")
 - wieviele Titel die Notation *und* ein GSW besitzen ("# Titel mit zusätzlicher GSW")
 - welche distinkten Strings als GSW vergeben sind ("enthaltene Textstrings").
-- ob die GSW automatisch ("a") oder manuell ("m") gematcht werden.
+- ob die GSW automatisch ("a") oder manuell ("m") oder gar nicht ("n") auf Wikidata-Entitäten gematcht werden.
 
 Die Informationen sind jeweils mit Links zu den jeweiligen Titeln bzw. einer Liste der GSW versehen.
 
-| Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m |
+| Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m/n |
 |---|---|---|---|---|---|
 | 99 | Städte, Kreisfreie Städte, Gemeinden, Ortsteile plus teilweise Stadtbezirke und (leider auch andere wie z.B. Klöster etc.) | 276139 | [276139](http://lobid.org/resources/search?q=coverage%3A%22%7C+99%22) | [hier](https://gist.github.com/acka47/90f6a0022ff8b22deafa4b19235f7d76) | a |
 | 97 | (Land)Kreise | [14368](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n97) | [14429](http://lobid.org/resources/search?q=coverage%3A%22%7C+97%22) | [hier](https://gist.github.com/acka47/d44ab5c19cf5ccb9c2f87ef2c0dfeee2) | a |
@@ -22,18 +22,22 @@ Die Informationen sind jeweils mit Links zu den jeweiligen Titeln bzw. einer Lis
 | 36 | Katholische Kirche. Diözesen | [1993](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n36) | [1969](http://lobid.org/resources/search?q=coverage%3A%22%7C+36%22) | [hier](https://gist.github.com/acka47/10527df0357eafd9eee99d075186c57e) | a |
 | 35 | Evangelische Kirche. Kirchenkreise | [212](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n35) | [200](http://lobid.org/resources/search?q=coverage%3A%22%7C+35%22) | [hier](https://gist.github.com/acka47/86552f99092a2900a6137a2a58cedb08) | [a](https://github.com/hbz/lobid-resources/issues/764#issuecomment-373400938) |
 | 28 | Eifel | [2715](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n28) | [688](http://lobid.org/resources/search?q=coverage%3A%22%7C+28%22) |"Nordeifel" (389), "Hohes Venn" (130), "Monschauer Land" (76), "Rureifel" (52), "Kalkeifel (33), "Mechernicher Voreifel" (13), "Kalterherberg" (1), Eifel" (1) | [m](https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493) |
-| 24 | Niederrhein-Gebiet | [6333](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n24) | [1259](http://lobid.org/resources/search?q=coverage%3A%22%7C+24%22) | [hier](https://gist.github.com/acka47/457bfea37a445f9fdbac28a314aa92e6)| n |
+| 24 | Niederrhein-Gebiet | [6333](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n24) | [1259](http://lobid.org/resources/search?q=coverage%3A%22%7C+24%22) | [hier](https://gist.github.com/acka47/457bfea37a445f9fdbac28a314aa92e6)| ? |
 | 14 | Sauerland | [3173](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n14) | [512](http://lobid.org/resources/search?q=coverage%3A%22%7C+14%22) | [hier](https://gist.github.com/acka47/1c1cce195b9a136bd835a32a49747ffa) | n |
-| 12 | Weserbergland | [1850](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n12) | [1469](http://lobid.org/resources/search?q=coverage%3A%22%7C+12%22) | [hier](https://gist.github.com/acka47/44c3dadf6279540cccfa5c63065ab3fc) | n |
+| 12 | Weserbergland | [1850](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n12) | [1469](http://lobid.org/resources/search?q=coverage%3A%22%7C+12%22) | [hier](https://gist.github.com/acka47/44c3dadf6279540cccfa5c63065ab3fc) | ? |
 | 10 | Westfälische Bucht | [4521](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n10) | [4313](http://lobid.org/resources/search?q=coverage%3A%22%7C+10%22) | [hier](https://gist.github.com/acka47/d76c0f043cb287f7c37e580dd85e3cac) | n |
 
-# Manuelles Matching
+# Kein Matching ("n")
+
+Für die Notationen 10, 14, 37 scheint ein Matching nicht sinnvoll, weil entweder überhaupt zu wenige GSW mit der Notation vergeben wurden (37) oder es sich um Einheiten handelt, die teilweise nicht in Wikidata auftauchen.
+
+# Manuelles Matching ("m")
 
 Bei einigen Notationen (28, 52, 54, 72, 74) werden nur wenige unterschiedliche Textstrings bei den GSW verwendet, so dass ein manuelles Matching sinnvoll ist. Das Matching wurde auch teilweise bereits vorbereitet, siehe https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
 
 Status: noch nicht umgesetzt, https://github.com/hbz/lobid-resources/issues/880
 
-# Automatisches Matching
+# Automatisches Matching ("a")
 
 GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren ist [hier](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren) beschrieben.
 
