@@ -1,3 +1,6 @@
+# Inhalt
+
+
 # Übersicht: Textstrings nach Notation
 
 Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "gliedernde Schlagwörter" (GSW) vergeben werden. Sie gibt folgende Informationen (Stand: März 2018):
