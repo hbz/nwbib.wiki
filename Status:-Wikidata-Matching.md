@@ -66,7 +66,7 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ## Ergebnis (Stand 17.07.2018)
 
-### Erfolgreiches Matching
+### Matching erfolgt
 
 - [294.063](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [296.176 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind **99,29%**
 
@@ -74,9 +74,9 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3).
 
-## Qualität des automatischen Matchings
+## Qualität des erfolgten Matchings
 
-todo, siehe https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren#ergebnis
+Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. [To Do] Eine genauere Analyse wird bald noch ergänzt, siehe die ältere Analyse unter https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren#ergebnis.
 
 ### Fehlerursachen
 
