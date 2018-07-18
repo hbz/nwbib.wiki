@@ -1,6 +1,5 @@
 # Inhalt
 
-**Table of Contents**
 - [Übersicht: Textstrings nach Notation](#ubersicht-textstrings-nach-notation)
 - [Kein Matching ("n")](#kein-matching-n)
 - [Manuelles Matching ("m")](#manuelles-matching-m)
