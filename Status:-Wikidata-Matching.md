@@ -33,12 +33,104 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ## Ergebnis (Stand 17.07.2018)
 
+### Erfolgreiches Matching
+
 - [294.063](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [296.176 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind **99,29%**
-- Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3)
+
+### Kein Matching erfolgt
+
+Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3)
 
 ## Qualität des automatischen Matchings
 
 todo, siehe https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren#ergebnis
+
+### Fehlerursachen
+
+Die Ursache von Nicht- oder Fehl-Matchings ist zumeist, dass die entsprechende Einheit nicht (mehr) eine von den administrativen Einheiten ist, die für das Matching von Wikidata geholt werden (Regierungsbezirk, Landkreis (auch preußisch), kreisfreie Stadt, Gemeinde, Ortsteil, Stadtteil von Düsseldorf oder Köln) oder dass es schlicht keinen entsprechenden Wikidata-Eintrag gibt. Im folgenden einige Beispiele:
+
+#### Stadtbezirke
+
+Teilweise sind als GSW zu Notation "99" Namen von jetzigen Stadtbezirken eingetragen, die aber nicht Teil des Matching-Indexes sind. Folglich kommt es zu Nicht- oder Fehl-Matchings. "Dortmund-Nord" wird etwa gar nicht gematcht und esgibt folgende Fehl-Matchings:
+
+- Stadtbezirke von Wuppertal
+   - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit gematcht auf http://www.wikidata.org/entity/Q15110959
+   - Wuppertal-Ronsdorf, derzeit http://www.wikidata.org/entity/Q15111937
+   - Wuppertal-Cronenberg, derzeit http://www.wikidata.org/entity/Q1140913
+   - ...
+- Remscheid-Lennep -> http://www.wikidata.org/entity/Q18923118
+- Stadtbezirke von Bonn
+   - Bonn-Beuel
+   - Bonn-Bad Godesberg
+   - ...
+- Stadtbezirke von Bonn
+   - Bonn-Beuel, derzeit http://www.wikidata.org/entity/Q2130101
+   - Bonn-Bad Godesberg, derzeit http://www.wikidata.org/entity/Q1279445
+   - ...
+- Stadtbezirke von Velbert (außer Neviges)
+
+#### Klöster
+
+Teilweise stehen als GSW zu "99" Namen von Klöstern, die ebenfalls nicht im Matching-Index sind.
+
+- "Graefenthal <Goch>" und "Goch-Gräfenthal"
+- Rees-Schledenhorst
+- Rees-Schledenhorst fälschlicherweise auf https://www.wikidata.org/wiki/Q1775996 gematcht
+
+#### Burgen & Schlösser
+
+Teilweise stehen als GSW zu "99" Namen von Burgen oder Schlössern, die ebenfalls nicht im Matching-Index sind. Beispiele:
+
+- "Aspel, Rees" derzeit nicht gematcht, siehe auch https://de.wikipedia.org/wiki/Haus_Aspel
+- "Reuschenberg <Elsdorf, Erftkreis>", derzeit nicht gematcht, siehe auch https://www.wikidata.org/wiki/Q15790363
+
+#### Bauernschaften
+
+- Ostendorf <Horstmar> -> https://www.wikidata.org/wiki/Q20181706
+- Gescher-Estern -> https://www.wikidata.org/wiki/Q43161686
+- Höven <Rosendahl, Coesfeld> -> https://www.wikidata.org/wiki/Q1579537
+
+#### Wohnplätze etc.
+
+- "Erkrath-Neandertal", derzeit nicht gematcht, siehe https://www.wikidata.org/wiki/Q47012158
+- - Köln-Severinsviertel
+
+#### Kein Wikidata-Eintrag
+
+Manche Ortsteile sind noch nicht in Wikdata verzeichnet.
+
+- "Sevelen <Issum>" und "Issum-Sevelen" (Issum ist vorhanden: https://www.wikidata.org/wiki/Q243337)
+- Sennelager-Thune (Sennelager gibt es: https://www.wikidata.org/wiki/Q883649)
+- Mönchengladbach-Hermges
+- Hagen-Nahmer
+- "Arrode <Werther, Westfalen>" bzw. "Werther-Arrode"
+- Kirchlinde <Arnsberg>
+- Heiligenhaus-Hofermühle
+- Remscheid-Bliedinghausen
+- Köln-Hohenlind
+- Rahm <Kerken>
+- Mönchengladbach-Geistenbeck
+- Hagen-Halden
+- Gerlingen <Wenden, Olpe>
+- Esbeck <Lippstadt>
+- Barendorf <Iserlohn>
+- Anröchte-Klieve
+- Herscheid-Kiesbert
+- Hagen-Oege
+
+#### Sonstige Nicht-Matches
+
+- "Engelskirchen-Braunswerth" -> Villa, siehe https://www.wikidata.org/wiki/Q15852896
+- Köln-Michaelshoven -> Diakonie, siehe https://www.wikidata.org/wiki/Q1208265
+- Wuppertal-Burgholz ->  Wald, siehe https://www.wikidata.org/wiki/Q1355524
+- Viersen-Johannistal -> Klinik: https://de.wikipedia.org/wiki/Heil-_und_Pflegeanstalt_S%C3%BCchteln-Johannistal_%E2%80%93_Abteilung_Waldniel
+- Solingen-Rupelrath -> Pfarre/Kapelle: https://www.wikidata.org/wiki/Q1566786
+- Wülfrath-Oberdüssel -> Gemarkung: https://www.wikidata.org/wiki/Q2123445
+- Kamp <Düsseldorf>
+- Hamm-Nord -> vielleicht "Hamm-Norden" (https://www.wikidata.org/wiki/Q19687910)?
+- Hagen-Kabel
+- Bonn- Bad Honnef
+- Grevenbroich-Welchenberg (ist Berg, Pfarrei, Kloster, Kinderheim...)
 
 # Manuelles Matching
 
