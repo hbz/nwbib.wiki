@@ -16,6 +16,10 @@
       - [Wohnplätze etc.](#wohnplatze-etc)
       - [Kein Wikidata-Eintrag](#kein-wikidata-eintrag)
       - [Sonstige Nicht-Matches](#sonstige-nicht-matches)
+- [Weiteres Vorgehen](#weiteres-vorgehen)
+  - [Ziel](#ziel)
+  - [Offene Fragen](#offene-fragen)
+  - [Verfahrensvorschlag](#verfahrensvorschlag)
 
 # Übersicht: Textstrings nach Notation
 
@@ -160,3 +164,32 @@ Manche Ortsteile sind noch nicht in Wikdata verzeichnet.
 - Hagen-Kabel
 - Bonn- Bad Honnef
 - Grevenbroich-Welchenberg (ist Berg, Pfarrei, Kloster, Kinderheim...)
+
+# Weiteres Vorgehen
+
+## Ziel
+
+Bevor Möglichkeiten für das weitere Vorgehen genannt werden, sollen zunächst noch einmal die Ziele genannt werden. Laut dem [Konzept](https://github.com/hbz/nwbib/wiki/Neukonzeption-der-Raumsystematik#ziele) gibt es folgende Ziele:
+
+> - hierarchische Darstellung der Raumnotationen nach Regierungsbezirken, Kreisen, Orten und Ortsteilen (entsprechend der Verwaltungsstruktur in NRW)
+> - keine Mehrfacheintragungen und Zusammenführung von Titeln zu einem Ortsteil vor und nach der Eingemeindung 
+
+Konkret bedeutet dies als Endergebnis:
+
+1. In Aleph werden keine Textstrings mehr verwendet, sondern ausschließlich NWBib-Notationen sowie QIDs (=Wikidata-IDs).
+2. Auf Basis der vorhandenen IDs wird eine hierarchische Repräsentation der Systematik angeboten ([Prototyp für die Notationen 96, 97, 99](https://test.nwbib.de/classification?t=Wikidata))
+
+Für das Erreichen des Ziels müssen technisch folgende Dinge umgesetzt werden:
+
+1. Alle GSW müssen in Aleph durch QIDs ersetzt oder gelöscht werden.
+2. Ein Verfahren zur leichten Übernahme von QIDs für die Katalogisierung muss existieren (siehe https://github.com/hbz/nwbib/issues/399)
+
+## Offene Fragen
+
+Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es muss geklärt werden, wie mit GSW - anderer Notationen umgegangen werden soll.
+
+## Verfahrensvorschlag
+
+Sollten auf einen Schlag möglichst alle GSW durch QIDs ersetzt werden, müssten wir a) das manuelle Matching umsetzen und b) Nicht- und Falsch-Matchings bei der automatisierten Variante minimieren, d.h. konkret neue Wikidata-Artikel anlegen sowie GSW in Aleph bereinigen. (Frau Niemann hat hier bereits einige Arbeit für Westfalen geleistet.)
+
+Das hbz kann regelmäßig Statistiken liefern, um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann. 
