@@ -27,6 +27,12 @@ Die Informationen sind jeweils mit Links zu den jeweiligen Titeln bzw. einer Lis
 | 12 | Weserbergland | [1850](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n12) | [1469](http://lobid.org/resources/search?q=coverage%3A%22%7C+12%22) | [hier](https://gist.github.com/acka47/44c3dadf6279540cccfa5c63065ab3fc) | |
 | 10 | Westfälische Bucht | [4521](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n10) | [4313](http://lobid.org/resources/search?q=coverage%3A%22%7C+10%22) | [hier](https://gist.github.com/acka47/d76c0f043cb287f7c37e580dd85e3cac) |  |
 
+# Manuelles Matching
+
+Bei einigen Notationen (28, 52, 54, 72, 74) werden nur wenige unterschiedliche Textstrings bei den GSW verwendet, so dass ein manuelles Matching sinnvoll ist. Das Matching wurde auch teilweise bereits vorbereitet, siehe https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
+
+Status: noch nicht umgesetzt, https://github.com/hbz/lobid-resources/issues/880
+
 # Automatisches Matching
 
 GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren ist [hier](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren) beschrieben.
@@ -131,9 +137,3 @@ Manche Ortsteile sind noch nicht in Wikdata verzeichnet.
 - Hagen-Kabel
 - Bonn- Bad Honnef
 - Grevenbroich-Welchenberg (ist Berg, Pfarrei, Kloster, Kinderheim...)
-
-# Manuelles Matching
-
-Die anderen Notationen können manuell gematcht werden, siehe https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
-
-Status: noch nicht umgesetzt, https://github.com/hbz/lobid-resources/issues/880
