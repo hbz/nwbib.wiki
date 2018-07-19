@@ -65,7 +65,7 @@ Momentan zeigen wir die Wikidata-Verlinkung nicht im HTML an, so dass dafür im 
 
 -----
 
-**Anmerkung:** lobid-resources beinhaltet die ganzen hbz-Verbunddaten. Allerdings finden sich die Informationen zu GSW und verlinkten Orten in Wikidata (i.e. die Felder `coverage` und `spatial`) nur bei NWBib-Titeln , so dass eine entsprechende Anfrage nicht einmal auf das NWBib-Set eingeschränkt werden muss. Falls für andere Anfragen eine solche Einschränkung nötig ist, sieht diese wie folgt aus: [`inCollection.id:"http://lobid.org/resources/HT014176012#!"`](https://lobid.org/resources/search?q=inCollection.id%3A%22https://lobid.org/resources/search?q=inCollection.id:%22http://lobid.org/resources/HT014176012#!%22). Zum vertieften Verständnis der Abfragemöglichkeiten von JSON-Daten in Elasticsearch siehe auch den Beitrag zu lobid-gnd ["Formulierung komplexer Suchanfragen"](http://blog.lobid.org/2018/07/06/lobid-gnd-queries.html).
+**Anmerkung:** lobid-resources beinhaltet die ganzen hbz-Verbunddaten. Allerdings finden sich die Informationen zu GSW und verlinkten Orten in Wikidata (i.e. die Felder `coverage` und `spatial`) nur bei NWBib-Titeln , so dass eine entsprechende Anfrage nicht explizit auf das NWBib-Set eingeschränkt werden muss. Falls für andere Anfragen eine solche Einschränkung nötig ist, sieht diese wie folgt aus: [`inCollection.id:"http://lobid.org/resources/HT014176012#!"`](https://lobid.org/resources/search?q=inCollection.id%3A%22https://lobid.org/resources/search?q=inCollection.id:%22http://lobid.org/resources/HT014176012#!%22). Zum vertieften Verständnis der Abfragemöglichkeiten von JSON-Daten in Elasticsearch siehe auch den Beitrag zu lobid-gnd ["Formulierung komplexer Suchanfragen"](http://blog.lobid.org/2018/07/06/lobid-gnd-queries.html).
 
 -----
 
@@ -79,16 +79,16 @@ Es lassen sich recht komplexe Anfragen mit lobid-resources generieren, z.B. nach
 Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "gliedernde Schlagwörter" (GSW) vergeben werden. Sie gibt folgende Informationen (Stand: März 2018):
 
 - wie viele Titel sind mit der jeweiligen Notation versehen ("# Titel mit Notation")
-- wieviele Titel die Notation *und* ein GSW besitzen ("# Titel mit zusätzlicher GSW")
+- wieviele Titel die Notation *und* ein GSW besitzen ("# Titel mit zusätzlichen GSW")
 - welche distinkten Strings als GSW vergeben sind ("enthaltene Textstrings").
 - ob die GSW automatisch ("a") oder manuell ("m") oder gar nicht ("n") auf Wikidata-Entitäten gematcht werden.
 
 Die Informationen sind jeweils mit Links zu den jeweiligen Titeln bzw. einer Liste der GSW versehen.
 
-| Notation | Content | # Titel mit Notation | # Titel mit zusätzlicher GSW | enthaltene Textstrings | a/m/n |
+| Notation | Content | # Titel mit Notation | # Titel mit zusätzlichen GSW | enthaltene Textstrings | a/m/n |
 |---|---|---|---|---|---|
-| 99 | Städte, Kreisfreie Städte, Gemeinden, Ortsteile plus teilweise Stadtbezirke und (leider auch andere wie z.B. Klöster etc.) | 276139 | [276139](http://lobid.org/resources/search?q=coverage%3A%22%7C+99%22) | [hier](https://gist.github.com/acka47/90f6a0022ff8b22deafa4b19235f7d76) | a |
-| 97 | (Land)Kreise | [14368](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n97) | [14429](http://lobid.org/resources/search?q=coverage%3A%22%7C+97%22) | [hier](https://gist.github.com/acka47/d44ab5c19cf5ccb9c2f87ef2c0dfeee2) | a |
+| 99 | Städte, kreisfreie Städte, Gemeinden, Ortsteile plus teilweise Stadtbezirke und leider auch andere wie z.B. Klöster etc. | 276139 | [276139](http://lobid.org/resources/search?q=coverage%3A%22%7C+99%22) | [hier](https://gist.github.com/acka47/90f6a0022ff8b22deafa4b19235f7d76) | a |
+| 97 | Kreise | [14368](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n97) | [14429](http://lobid.org/resources/search?q=coverage%3A%22%7C+97%22) | [hier](https://gist.github.com/acka47/d44ab5c19cf5ccb9c2f87ef2c0dfeee2) | a |
 | 96 | Regierungsbezirke | [1562](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n96) | [1565](http://lobid.org/resources/search?q=coverage%3A%22%7C+96%22) | [hier](https://gist.github.com/acka47/8493783d025d75b4beba31532c39ae90) | a |
 | 74 | Kleinere weltliche Territorien in Westfalen | [534](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n74) | [515](http://lobid.org/resources/search?q=coverage%3A%22%7C+74%22) | [hier](https://gist.github.com/acka47/420047c8be3bc4979d9dffa814bcbb03) | [m](https://github.com/hbz/lobid-resources/issues/764#issuecomment-381528068) |
 | 72 | Kleinere geistliche Territorien in Westfalen | [41](https://nwbib.de/search?nwbibspatial=http%3A%2F%2Fpurl.org%2Flobid%2Fnwbib-spatial%23n72) | [39](http://lobid.org/resources/search?q=coverage%3A%22%7C+72%22) | "Hochstift Corvey" (38), "Höxter" (8), "Corvey" (2), "Herford (Reichsstift)" (1) | [m](https://github.com/hbz/lobid-resources/issues/764#issuecomment-373405405) |
@@ -137,7 +137,7 @@ Die Ursache von Nicht- oder Fehl-Matchings ist zumeist, dass die entsprechende E
 
 #### Stadtbezirke
 
-Teilweise sind als GSW zu Notation "99" Namen von jetzigen Stadtbezirken eingetragen, die aber nicht Teil des Matching-Indexes sind. Folglich kommt es zu Nicht- oder Fehl-Matchings. "Dortmund-Nord" wird etwa gar nicht gematcht und esgibt folgende Fehl-Matchings:
+Teilweise sind als GSW zu Notation "99" Namen von jetzigen Stadtbezirken eingetragen, die aber nicht Teil des Matching-Indexes sind. Folglich kommt es zu Nicht- oder Fehl-Matchings. "Dortmund-Nord" wird etwa gar nicht gematcht und es gibt folgende Fehl-Matchings:
 
 - Stadtbezirke von Wuppertal
    - Vohwinkel (Stadtbezirk von Wuppertal) wird derzeit gematcht auf http://www.wikidata.org/entity/Q15110959
@@ -245,10 +245,11 @@ Für das Erreichen des Ziels müssen technisch folgende Dinge umgesetzt werden:
 
 Es sollten möglichst alle GSW durch QIDs ersetzt werden, um das Projekt abzuschließen und nicht noch länger hinzuziehen. Folgende Aufgaben müssten erledigt werden:
 
-- *hbz*: Umsetzen des manuellen Matchings, mit vorheriger Kontrolle der Vorschläge unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff durch die NWBbi-Redaktion.
-- *NWBib-Redaktion*: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren, müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. (Frau Niemann und Frau Pflughaupt haben hier bereits einiges auf Wikidata (siehe [hier](https://www.wikidata.org/wiki/Special:Contributions/NWBib-Nie) und [hier](https://www.wikidata.org/wiki/Special:Contributions/Nwbibduesseldorf)) und in Aleph geleistet.) Einige wichtige Punkte/Fragen:
+1. *NWBib-Redaktion*: Kontrolle der Vorschläge zum manuellen Matching unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
+2. *hbz*: Umsetzen des manuellen Matchings
+3. *NWBib-Redaktion*: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren, müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. Frau Niemann und Frau Pflughaupt haben hier bereits einiges auf Wikidata (siehe [hier](https://www.wikidata.org/wiki/Special:Contributions/NWBib-Nie) und [hier](https://www.wikidata.org/wiki/Special:Contributions/Nwbibduesseldorf)) und in Aleph geleistet. Einige wichtige Punkte/Fragen:
     - Für [nicht-gematchte GSW](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching#kein-matching-erfolgt) müssen neue Wikidata-Einträge angelegt werden.
     - Bei Fehlern müssen u.U. GSW gelöscht oder Notationen geändert werden. Eine umfangreiche aber nicht umfassende Liste von Problemen ist im Abschnitt [Fehlerursachen](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching#fehlerursachen) zu finden. Die für Juli ausstehende Aktualisierung der Analyse der Matchingqualität wird weitere Baustellen offenbaren.
     - Da dies eine häufige Fehlerquelle ist, sollte diskutiert werden: Wie soll mit Namen von Stadtbezirken als GSW umgegangen werden?
     - Wie gesagt gibt es [378 GSW, die nicht auf einen Wikidata-Eintrag gematcht werden konnten und nur ein einziges Mal in der NWBib vorkommen](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3#file-not-matched-coverage-txt-L274-L651). Es sollte überlegt werden, ob diese der Einfachheit halber gelöscht werden bzw. durch andere GSW ersetzt werden, die häufiger vorkommen.
-- *hbz*: Um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann, sollten regelmäßig aktualisierte Statistiken zu Nicht- und Falschmatchings geliefert werden.
+4. *hbz*: Um den Fortschritt zu dokumentieren und um zu erkennen, wann ein Umstieg bei der Katalogisierung stattfinden kann, sollten regelmäßig aktualisierte Statistiken zu Nicht- und Falschmatchings geliefert werden.
