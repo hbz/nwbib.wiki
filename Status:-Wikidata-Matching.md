@@ -239,13 +239,13 @@ Für das Erreichen des Ziels müssen technisch folgende Dinge umgesetzt werden:
 
 ## Offene Fragen
 
-- Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es muss geklärt werden, wie mit GSW - anderer Notationen umgegangen werden soll.
+Bisher ging es in der Diskussion meist nur um GSW der Notationen 96, 97, 99. Es muss geklärt werden, wie mit GSW - anderer Notationen umgegangen werden soll.
 
 ## Verfahrensvorschlag
 
 Es sollten möglichst alle GSW durch QIDs ersetzt werden, um das Projekt abzuschließen und nicht noch länger hinzuziehen. Folgende Aufgaben müssten erledigt werden:
 
-1. *NWBib-Redaktion*: Kontrolle der Vorschläge zum manuellen Matching unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
+1. *NWBib-Redaktion*: Entscheidung zum Umgang mit GSW aus anderen Notationen als 96, 97, 99. Wenn Matching erwünscht, dann Kontrolle der Vorschläge zum manuellen Matching unter https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
 2. *hbz*: Umsetzen des manuellen Matchings
 3. *NWBib-Redaktion*: Um Nicht- und Falsch-Matchings bei der automatisierten Variante wenn nicht auszuschließen, so doch zu minimieren, müssen neue Wikidata-Artikel angelegt sowie GSW in Aleph bereinigt/korrigiert werden. Frau Niemann und Frau Pflughaupt haben hier bereits einiges auf Wikidata (siehe [hier](https://www.wikidata.org/wiki/Special:Contributions/NWBib-Nie) und [hier](https://www.wikidata.org/wiki/Special:Contributions/Nwbibduesseldorf)) und in Aleph geleistet. Einige wichtige Punkte/Fragen:
     - Für [nicht-gematchte GSW](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching#kein-matching-erfolgt) müssen neue Wikidata-Einträge angelegt werden.
