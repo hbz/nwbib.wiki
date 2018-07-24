@@ -78,8 +78,8 @@ Es lassen sich recht komplexe Anfragen mit lobid-resources generieren, z.B. nach
 
 Die folgende Übersicht beinhaltet alle Notationen, bei denen zusätzlich auch "gliedernde Schlagwörter" (GSW) vergeben werden. Sie gibt folgende Informationen (Stand: März 2018):
 
-- wie viele Titel sind mit der jeweiligen Notation versehen ("# Titel mit Notation")
-- wieviele Titel die Notation *und* ein GSW besitzen ("# Titel mit zusätzlichen GSW")
+- wie viele Titel sind mit der jeweiligen Notation versehen ("Titel mit Notation")
+- wieviele Titel die Notation *und* ein GSW besitzen ("Titel mit zusätzlichen GSW")
 - welche distinkten Strings als GSW vergeben sind ("enthaltene Textstrings").
 - ob die GSW automatisch ("a") oder manuell ("m") oder gar nicht ("n") auf Wikidata-Entitäten gematcht werden.
 
