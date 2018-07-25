@@ -129,7 +129,93 @@ Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inC
 
 ## Qualität des erfolgten Matchings
 
-Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. [To Do] Eine genauere Analyse wird bald noch ergänzt, siehe die ältere Analyse unter https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren#ergebnis.
+Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die etwa 80 Strings mit einem Score von weniger als 35 Punkten:
+
+```csv
+777 Bergisch Gladbach, 34,14168, Q15122735
+  5 Düsseldorf  Nord, 33,726707, Q1428808
+  1 Velbert Hardenberg, 33,02556, Q1982226
+  1 Detmold Leistrup Meiersfeld, 32,420135, Q48223
+  4 Weilerswist Klein Vernich, 30,11564, Q1319918
+  1 Delbrück Nordhagen, 27,355064, Q257474
+  1 Delbrück Sudhagen, 27,355064, Q257474
+  5 Leistrup Meiersfeld, 26,995823, Q48223
+ 24 Bockum  Düsseldorf, 26,563402, Q881495
+  3 Düsseldorf Bockum, 26,563402, Q881495
+  8 Düsseldorf Einbrungen, 26,563402, Q881495
+  2 Düsseldorf Froschenteich, 26,563402, Q881495
+  1 Einbrungen  Düsseldorf, 26,563402, Q881495
+  6 Ober Rödinghausen, 25,968708, Q1661576
+281 Steinfurt  Westfalen, 25,652203, Q181609
+ 17 Heddinghausen  Preußisch Oldendorf, 25,47002, Q798710
+ 25 Montjoie, 25,3662, Q200783
+  2 Rhein Erft Kreis, 25,324818, Q3989
+  1 Ondrup  Lüdinghausen, 24,9605, Q2271723
+  3 Petershagen Gernheim, 24,021774, Q2042265
+  1 Detmold Herberhausen, 23,494864, Q48220
+  1 Herberhausen  Detmold, 23,494864, Q48220
+  3 Herne Holsterhausen, 23,238422, Q834265
+  8 Holsterhausen  Herne, 23,238422, Q834265
+  8 Klein Vernich, 23,196194, Q1319918
+  1 Olpe Kleusheim, 22,896128, Q437316
+ 34 Förde  Lennestadt, 21,944344, Q1546105
+  1 Lennestadt Förde, 21,944344, Q1546105
+  2 Senne II, 21,43061, Q2271193
+  1 Erkrath Millrath, 21,216883, Q1355151
+  3 Aachen Frankenberg, 21,132565, Q1390913
+  1 Rödinghausen  Menden  Sauerland, 21,076735, Q1661576
+  1 Kreuztal Langenau, 20,924334, Q1017351
+  2 Langenau  Kreuztal, 20,924334, Q1017351
+ 18 Einbrungen, 20,176033, Q881495
+  1 Hückelhoven Doverhahn, 20,126688, Q1252946
+  2 Städteregion Aachen, 19,905622, Q200743
+ 19 Weilerswist Vernich, 19,487036, Q1319918
+  1 Märkischer Kreis, 18,701988, Q5535
+  1 Essen Königssteele, 18,568005, Q1368652
+  1 Nordhagen, 18,329996, Q257474
+  1 Sudhagen, 18,329996, Q257474
+  1 Wehrendorf  Vlotho, 18,32867, Q2508050
+ 72 Remscheid Lennep, 18,064587, Q18923118
+ 86 Bonn Beuel, 17,909613, Q2130101
+ 12 Gernheim, 17,906096, Q2042265
+  1 Liemke, 17,906096, Q2244792
+  7 Bonn Hardtberg, 17,755737, Q153774
+  2 Kleusheim, 17,755125, Q437316
+  3 Velpe, 17,755125, Q2512628
+  3 Menden Rödinghausen, 17,6719, Q1661576
+ 20 Bonn Bad Godesberg, 17,25031, Q1279445
+109 Bonn  Bad Godesberg, 17,25031, Q1279445
+ 11 Oestrum  Duisburg, 17,17805, Q819743
+  7 Bielefeld Gadderbaum, 17,121202, Q23559794
+  1 Wilnsdorf Unterwilden, 16,985931, Q2570532
+  1 Bottenbach  Kreuztal, 16,985191, Q1017351
+  1 Kreuztal Bottenbach, 16,985191, Q1017351
+  1 Langenberg Velbert, 14,918762, Q2407574
+106 Langenberg  Velbert, 14,918762, Q2407574
+ 24 Velbert Langenberg, 14,918762, Q2407574
+  2 Velbert  Langenberg, 14,918762, Q2407574
+206 Bonn Godesberg, 14,632014, Q1279445
+  2 Eßhoff, 14,486264, Q1368836
+  1 Klafeld, 14,254554, Q1499068
+  1 Böckenförde, 13,425621, Q1019826
+ 50 Lennep, 13,425621, Q18923118
+  1 Behringhausen, 11,2296505, Q151243
+ 11 Hasslinghausen, 11,2296505, Q1592134
+  9 Großburlo, 11,185249, Q23835486
+  2 Solterwisch, 11,185249, Q832070
+  4 Trompet, 10,987199, Q819743
+  1 Untergrüne, 10,987199, Q1551893
+  1 Unterwilden, 9,721399, Q2570532
+  2 Solingen Unterburg, 9,6745405, Q1014705
+  7 Kirchende, 9,384362, Q1506575
+ 11 Gadderbaum, 8,457589, Q23559794
+  2 Vaals, 8,264835, Q325180
+  1 Gielgen, 8,128334, Q317334
+  2 Steinbründorf, 7,9377303, Q2508050
+  1 Wehrendorf, 7,9377303, Q2508050
+
+```
+
 
 ### Fehlerursachen
 
