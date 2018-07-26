@@ -15,7 +15,7 @@
     + [Fehlerursachen](#fehlerursachen)
       - [Inkorrekte Notationen](#inkorrekte-notationen)
       - [Stadtbezirke](#stadtbezirke)
-      - [Klöster](#kl-ster)
+      - [Klöster](#kl%C3%B6ster)
       - [Burgen & Schlösser](#burgen--schl%C3%B6sser)
       - [Bauernschaften](#bauernschaften)
       - [Wohnplätze etc.](#wohnpl-tze-etc)
