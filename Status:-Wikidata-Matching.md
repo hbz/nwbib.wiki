@@ -225,16 +225,6 @@ Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab e
 
 Die Ursache von Nicht- oder Fehl-Matchings ist zumeist, dass die entsprechende Einheit nicht (mehr) eine von den administrativen Einheiten ist, die für das Matching von Wikidata geholt werden (Regierungsbezirk, Landkreis (auch preußisch), kreisfreie Stadt, Gemeinde, Ortsteil, Stadtteil von Düsseldorf oder Köln) oder dass es schlicht keinen entsprechenden Wikidata-Eintrag gibt. Im folgenden einige Beispiele:
 
-#### Inkorrekte Notationen
-
-Da wir Kreise auf Kreise matchen, gibt es Fehler bei Eintragungen eines Kreises mit einer anderen Notation als `97`. Hier eine Liste dieser Fälle (Quelle ist [http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv)):
-
-- "Rhein Erft Kreis |99" ist gematcht mit [Q3989](http://www.wikidata.org/entity/Q3989) (Bergheim) anstatt [Q6292](http://www.wikidata.org/entity/Q6292) (Rhein-Erft-Kreis)
-- "Mettmann  Kreis |99" ist gematcht mit [Q14878](http://www.wikidata.org/entity/Q14878) (Mettmann) anstatt [Q6257](http://www.wikidata.org/entity/Q6257) (Kreis Mettman)
-- "Kreis Wesel |99" gematcht auf [Q4011](http://www.wikidata.org/entity/Q4011) anstatt [Q6245](http://www.wikidata.org/entity/Q6245)
-- "Kreis Viersen |99 " und "Viersen  Kreis |99" ist gematcht mit [Q3902](http://www.wikidata.org/entity/Q3902) anstatt [Q6249](http://www.wikidata.org/entity/Q6249)
-- Weitere Kreise in Notation 99: "Kleve  Kreis |99" , "Kreis Kleve |99 ", "Kreis Heinsberg |99 ", "Rhein Kreis Neuss |99 ", "Ennepe Ruhr Kreis |99 ", " Rhein Sieg Kreis |99 ", "Märkischer Kreis |99 "
-
 #### Stadtbezirke
 
 Teilweise sind als GSW zu Notation "99" Namen von jetzigen Stadtbezirken eingetragen, die aber nicht Teil des Matching-Indexes sind. Folglich kommt es zu Nicht- oder Fehl-Matchings. "Dortmund-Nord" wird etwa gar nicht gematcht und es gibt folgende Fehl-Matchings:
@@ -303,6 +293,16 @@ Manche Ortsteile sind noch nicht in Wikdata verzeichnet.
 - Anröchte-Klieve
 - Herscheid-Kiesbert
 - Hagen-Oege
+
+#### Inkorrekte Notationen
+
+Einige Fehlmatchings entstehen auch durch inkorrekte Notationen in den Aleph-Daten. Da wir Kreise auf Kreise matchen, gibt es Fehler bei Eintragungen eines Kreises mit einer anderen Notation als `97`. Hier eine Liste dieser Fälle (Quelle ist [http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv)):
+
+- "Rhein Erft Kreis |99" ist gematcht mit [Q3989](http://www.wikidata.org/entity/Q3989) (Bergheim) anstatt [Q6292](http://www.wikidata.org/entity/Q6292) (Rhein-Erft-Kreis)
+- "Mettmann  Kreis |99" ist gematcht mit [Q14878](http://www.wikidata.org/entity/Q14878) (Mettmann) anstatt [Q6257](http://www.wikidata.org/entity/Q6257) (Kreis Mettman)
+- "Kreis Wesel |99" gematcht auf [Q4011](http://www.wikidata.org/entity/Q4011) anstatt [Q6245](http://www.wikidata.org/entity/Q6245)
+- "Kreis Viersen |99 " und "Viersen  Kreis |99" ist gematcht mit [Q3902](http://www.wikidata.org/entity/Q3902) anstatt [Q6249](http://www.wikidata.org/entity/Q6249)
+- Weitere Kreise in Notation 99: "Kleve  Kreis |99" , "Kreis Kleve |99 ", "Kreis Heinsberg |99 ", "Rhein Kreis Neuss |99 ", "Ennepe Ruhr Kreis |99 ", " Rhein Sieg Kreis |99 ", "Märkischer Kreis |99 "
 
 #### Sonstige Nicht-Matches
 
