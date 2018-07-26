@@ -7,7 +7,7 @@
   - [Ergebnis (Stand 17.07.2018)](#ergebnis-stand-17072018)
     - [Matching erfolgt](#matching-erfolgt)
     - [Kein Matching erfolgt](#kein-matching-erfolgt)
-  - [Qualität des erfolgten Matchings](#qualitat-des-erfolgten-matchings)
+  - [Qualität des erfolgten Matchings](#qualit%C3%A4t-des-erfolgten-matchings)
     - [Fehlerursachen](#fehlerursachen)
       - [Stadtbezirke](#stadtbezirke)
       - [Klöster](#kloster)
