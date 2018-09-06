@@ -8,7 +8,7 @@
 - [Kein Matching](#kein-matching)
 - [Manuelles Matching](#manuelles-matching)
 - [Automatisches Matching](#automatisches-matching)
-  * [Ergebnis (Stand 17.07.2018)](#ergebnis-stand-17072018)
+  * [Ergebnis](#ergebnis)
     + [Matching erfolgt](#matching-erfolgt)
     + [Kein Matching erfolgt](#kein-matching-erfolgt)
   * [Qualität des erfolgten Matchings](#qualit%C3%A4t-des-erfolgten-matchings)
@@ -122,15 +122,17 @@ Status: noch nicht umgesetzt, https://github.com/hbz/lobid-resources/issues/880
 
 GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren ist [hier](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren) beschrieben.
 
-## Ergebnis (Stand 17.07.2018)
+## Ergebnis
 
 ### Matching erfolgt
 
-- [294.063](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [296.176 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind **99,29%**
+- **Stand 17.07.2018**: [294.063](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [296.176 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,29%.
+- **Stand 06.09.2018**: [296.023](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [297.691 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,43%.
 
 ### Kein Matching erfolgt
 
-Es gibt [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial). Hier die [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3), von denen 378 nur einmal in der NWBib vorkommen.
+- **Stand 17.07.2018**: [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/9ea4fbe9be90fff5e7e489eeb96e5b60fbd9445d) (378 kommen nur einmal in der NWBib vor)
+- **Stand 06.09.2018**: [1668 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 240 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/9b1cdaca58ddc9da7852ba8ae2f4cd459db91b88) (142 kommen nur einmal in der NWBib vor)
 
 ## Qualität des erfolgten Matchings
 
