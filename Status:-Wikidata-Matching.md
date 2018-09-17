@@ -139,57 +139,47 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ## Qualität des erfolgten Matchings
 
-Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die ~etwa 80 (17.07.2018)~ knapp 49 (Stand 06.09.2018) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
+Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die ~etwa 80 (17.07.2018)~  ~49 (Stand 06.09.2018)~ 38 (Stand: 17.09.2018) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
 
 ```csv
-      1 Hellenthal  Losheimer Graben |99 ,"33,156746",Q317741
-      1 St  Tönis |99 ,"33,02421",Q163570
-      4 Weilerswist Klein Vernich |99 ,"30,434687",Q1319918
-      1 Monheim Laacherhof |99 ,"26,81214",Q56008108
-      6 Ober Rödinghausen |99 ,"26,108099",Q1661576
-     17 Heddinghausen  Preußisch Oldendorf |99 ,"25,932768",Q798710
-     25 Montjoie |99 ,"25,606903",Q200783
-      3 Petershagen Gernheim |99 ,"24,174967",Q2042265
-      8 Klein Vernich |99 ,"23,511522",Q1319918
-      3 Herne Holsterhausen |99 ,"23,386683",Q834265
-      8 Holsterhausen  Herne |99 ,"23,386683",Q834265
-      2 Krefeld Hülserberg |99 ,"22,852146",Q56098383
-     35 Förde  Lennestadt |99 ,"22,05903",Q1546105
-      2 Senne II |99 ,"21,780687",Q2271193
-      1 Kreuztal Langenau |99 ,"21,225832",Q1017351
-      2 Langenau  Kreuztal |99 ,"21,225832",Q1017351
-      2 Städteregion Aachen |99 ,"20,514511",Q200836
-      4 Würselen Broichweiden |99 ,"19,952261",Q925277
-      1 Oberbergischer Kreis |99 ,"19,528143",Q1776765
-      1 Nordhagen |99 ,"18,869434",Q257474
-      1 Sudhagen |99 ,"18,869434",Q257474
-     12 Gernheim |99 ,"18,054848",Q2042265
-      1 Liemke |99 ,"18,054848",Q2244792
-      2 Kleusheim |99 ,"17,90175",Q437316
-      3 Velpe |99 ,"17,90175",Q2512628
-      1 Forst  Eitorf |99 ,"17,626972",Q879119
-      7 Bielefeld Gadderbaum |99 ,"17,245602",Q23559794
-     31 Wiehl  Oberbergischer Kreis |99 ,"16,956028",Q1897697
-    109 Bonn  Bad Godesberg |99 ,"16,68175",Q1507753
-     19 Bonn Bad Godesberg |99 ,"16,68175",Q1507753
-     72 Remscheid Lennep |99 ,"16,580473",Q18923118
-   1097 Wesel |99 ,"16,506264",Q163068
-     86 Bonn Beuel |99 ,"15,992079",Q881699
-    272 Kempen  Viersen |99 ,"15,27419",Q2318781
-      2 Eßhoff |99 ,"14,6548395",Q1368836
-      1 Weilerswist Großvernich |99 ,"14,289419",Q1279529
-    206 Bonn Godesberg |99 ,"14,0267105",Q1507753
-     46 Baerl |99 ,"13,739887",Q2147850
-      2 Hülserberg |99 ,"13,739887",Q56098383
-      2 Broichweiden |99 ,"13,58947",Q925277
-    503 Meerbusch |99 ,"12,942214",Q1805402
-      9 Großburlo |99 ,"11,325105",Q23835486
-      1 Behringhausen |99 ,"11,266901",Q151243
-     11 Hasslinghausen |99 ,"11,266901",Q1592134
-     50 Lennep |99 ,"11,143153",Q18923118
-      7 Kirchende |99 ,"9,539447",Q1506575
-     11 Gadderbaum |99 ,"8,4506235",Q23559794
-     21 Großvernich |99 ,"6,3479924",Q1279529
+      1 Oberbergischer Kreis |99 ,"34,879673",Q4181
+      1 Hellenthal  Losheimer Graben |99 ,"33,687897",Q317741
+      2 Städteregion Aachen |99 ,"31,382538",Q4068
+      4 Weilerswist Klein Vernich |99 ,"30,84699",Q1319918
+      1 Monheim Laacherhof |99 ,"27,220047",Q56008108
+     18 Heddinghausen  Preußisch Oldendorf |99 ,"26,454504",Q798710
+      6 Ober Rödinghausen |99 ,"26,454145",Q1661576
+      3 Petershagen Gernheim |99 ,"24,357079",Q2042265
+      8 Klein Vernich |99 ,"23,921715",Q1319918
+      3 Herne Holsterhausen |99 ,"23,561457",Q834265
+      9 Holsterhausen  Herne |99 ,"23,561457",Q834265
+      2 Krefeld Hülserberg |99 ,"23,169779",Q56098383
+     31 Burbach  Siegen Wittgenstein |99 ,"22,5056",Q1625527
+     35 Förde  Lennestadt |99 ,"22,369743",Q1546105
+      2 Senne II |99 ,"22,172997",Q2271193
+      1 Kreuztal Langenau |99 ,"21,623655",Q1017351
+      2 Langenau  Kreuztal |99 ,"21,623655",Q1017351
+     73 Altena  Westf |99 ,"19,705145",Q1157435
+      1 Nordhagen |99 ,"19,09343",Q257474
+      1 Sudhagen |99 ,"19,09343",Q257474
+      1 Liemke |99 ,"18,234259",Q2244792
+     12 Gernheim |99 ,"18,234259",Q2042265
+      2 Kleusheim |99 ,"18,088718",Q437316
+      3 Velpe |99 ,"18,088718",Q2512628
+      1 Forst  Eitorf |99 ,"18,083946",Q879119
+      7 Bielefeld Gadderbaum |99 ,"17,406918",Q23559794
+   2082 Oberhausen  Rheinland |99 ,"17,39333",Q2035183
+     72 Remscheid Lennep |99 ,"16,9088",Q18923118
+      2 Eßhoff |99 ,"14,884783",Q1368836
+      1 Weilerswist Großvernich |99 ,"14,620812",Q1279529
+      2 Hülserberg |99 ,"13,929816",Q56098383
+      9 Großburlo |99 ,"11,527218",Q23835486
+     11 Hasslinghausen |99 ,"11,452891",Q1592134
+      1 Behringhausen |99 ,"11,452891",Q151243
+     50 Lennep |99 ,"11,357114",Q18923118
+      7 Kirchende |99 ,"9,734942",Q1506575
+     11 Gadderbaum |99 ,"8,472841",Q23559794
+     21 Großvernich |99 ,"6,513831",Q1279529
 ```
 
 
