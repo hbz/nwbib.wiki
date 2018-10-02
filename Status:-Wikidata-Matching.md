@@ -129,12 +129,16 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 - **Stand 17.07.2018**: [294.063](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [296.176 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,29%.
 - **Stand 06.09.2018**: [296.023](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [297.691 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,43%.
 - **Stand 17.09.2018**: [297.679](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [297.920 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,92%.
+- **Stand 02.10.2018**: [298.180](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [298.284 Einträgen mit den Notationen 99, 97, 96,36, 35 und einem GSW](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) sind gematcht. Das sind 99,97%.
+   - Zusätzlich: [6570](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+_exists_%3Aspatial) von [8117](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29) Einträgen mit anderen Notationen und GSW haben ein Matching zu Wikdata
 
 ### Kein Matching erfolgt
 
 - **Stand 17.07.2018**: [2106 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 649 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/9ea4fbe9be90fff5e7e489eeb96e5b60fbd9445d) (378 kommen nur einmal in der NWBib vor)
 - **Stand 06.09.2018**: [1668 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 240 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/9b1cdaca58ddc9da7852ba8ae2f4cd459db91b88) (142 kommen nur einmal in der NWBib vor)
 - **Stand 17.09.2018**: [241 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 79 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/088f2705d1692763cc070eaf975ecb757f58c285) (47 kommen nur einmal in der NWBib vor)
+- **Stand 02.10.2018**: [104 Titel ohne Wikidata-Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 16 GSW](https://gist.github.com/acka47/94227c2a13c7e284a9c2d07700e364d3/44e5a85069f5b2eabadec4913683c03b873d0550)
+  - Sonstige Notationen: [1547 Titel ohne Wikidata Match](http://lobid.org/resources/search?q=inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3Acoverage+AND+NOT+coverage%3A%2899+OR+97+OR+96+OR+36+OR+35%29+AND+NOT+_exists_%3Aspatial), [Liste der nicht gematchten 35 GSW](https://gist.github.com/acka47/d1719fb2329853ef8e02d284aa2f430d/9d6790a880b50547945473d4bff508b1afcfe4fc) (davon 21 der Notation 37, wo sich ein Matching eventuell gar nicht lohnt)
 
 
 ## Qualität des erfolgten Matchings
@@ -142,44 +146,32 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die ~etwa 80 (17.07.2018)~  ~49 (Stand 06.09.2018)~ 38 (Stand: 17.09.2018) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
 
 ```csv
-      1 Oberbergischer Kreis |99 ,"34,879673",Q4181
-      1 Hellenthal  Losheimer Graben |99 ,"33,687897",Q317741
-      2 Städteregion Aachen |99 ,"31,382538",Q4068
-      4 Weilerswist Klein Vernich |99 ,"30,84699",Q1319918
-      1 Monheim Laacherhof |99 ,"27,220047",Q56008108
-     18 Heddinghausen  Preußisch Oldendorf |99 ,"26,454504",Q798710
-      6 Ober Rödinghausen |99 ,"26,454145",Q1661576
-      3 Petershagen Gernheim |99 ,"24,357079",Q2042265
-      8 Klein Vernich |99 ,"23,921715",Q1319918
-      3 Herne Holsterhausen |99 ,"23,561457",Q834265
-      9 Holsterhausen  Herne |99 ,"23,561457",Q834265
-      2 Krefeld Hülserberg |99 ,"23,169779",Q56098383
-     31 Burbach  Siegen Wittgenstein |99 ,"22,5056",Q1625527
-     35 Förde  Lennestadt |99 ,"22,369743",Q1546105
-      2 Senne II |99 ,"22,172997",Q2271193
-      1 Kreuztal Langenau |99 ,"21,623655",Q1017351
-      2 Langenau  Kreuztal |99 ,"21,623655",Q1017351
-     73 Altena  Westf |99 ,"19,705145",Q1157435
-      1 Nordhagen |99 ,"19,09343",Q257474
-      1 Sudhagen |99 ,"19,09343",Q257474
-      1 Liemke |99 ,"18,234259",Q2244792
-     12 Gernheim |99 ,"18,234259",Q2042265
-      2 Kleusheim |99 ,"18,088718",Q437316
-      3 Velpe |99 ,"18,088718",Q2512628
-      1 Forst  Eitorf |99 ,"18,083946",Q879119
-      7 Bielefeld Gadderbaum |99 ,"17,406918",Q23559794
-   2082 Oberhausen  Rheinland |99 ,"17,39333",Q2035183
-     72 Remscheid Lennep |99 ,"16,9088",Q18923118
-      2 Eßhoff |99 ,"14,884783",Q1368836
-      1 Weilerswist Großvernich |99 ,"14,620812",Q1279529
-      2 Hülserberg |99 ,"13,929816",Q56098383
-      9 Großburlo |99 ,"11,527218",Q23835486
-     11 Hasslinghausen |99 ,"11,452891",Q1592134
-      1 Behringhausen |99 ,"11,452891",Q151243
-     50 Lennep |99 ,"11,357114",Q18923118
-      7 Kirchende |99 ,"9,734942",Q1506575
-     11 Gadderbaum |99 ,"8,472841",Q23559794
-     21 Großvernich |99 ,"6,513831",Q1279529
+     17 Heddinghausen  Preußisch Oldendorf|99 ,"26,855623",Q798710
+      3 Petershagen Gernheim|99 ,"24,489777",Q2042265
+      2 Klein Vernich|99 ,"24,148233",Q1319918
+      3 Herne Holsterhausen|99 ,"23,69178",Q834265
+      8 Holsterhausen  Herne|99 ,"23,69178",Q834265
+     35 Förde  Lennestadt|99 ,"22,672707",Q1546105
+     31 Burbach  Siegen Wittgenstein|99 ,"22,481035",Q1625527
+      2 Senne II|99 ,"22,469162",Q2271193
+      6 Ober Rödinghausen|99 ,"22,012714",Q1661576
+      1 Kreuztal Langenau|99 ,"21,8439",Q1017351
+      2 Langenau  Kreuztal|99 ,"21,8439",Q1017351
+     72 Altena  Westf|99 ,"20,008686",Q1157435
+      1 Nordhagen|99 ,"19,314178",Q257474
+      1 Sudhagen|99 ,"19,314178",Q257474
+     12 Gernheim|99 ,"18,353443",Q2042265
+      1 Liemke|99 ,"18,353443",Q2244792
+      2 Kleusheim|99 ,"18,24863",Q437316
+      3 Velpe|99 ,"18,24863",Q2512628
+      7 Bielefeld Gadderbaum|99 ,"17,531101",Q23559794
+      2 Eßhoff|99 ,"15,024708",Q1368836
+      9 Großburlo|99 ,"11,652989",Q23835486
+      1 Behringhausen|99 ,"11,643241",Q151243
+     11 Hasslinghausen|99 ,"11,643241",Q1592134
+      7 Kirchende|99 ,"9,887161",Q1506575
+     11 Gadderbaum|99 ,"8,527262",Q23559794
+
 ```
 
 
