@@ -143,7 +143,7 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ## Qualität des erfolgten Matchings
 
-Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die ~etwa 80 (17.07.2018)~  ~49 (Stand 06.09.2018)~ 38 (Stand: 17.09.2018) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
+Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die 25 (Stand 2018-10-02) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
 
 ```csv
      17 Heddinghausen  Preußisch Oldendorf|99 ,"26,855623",Q798710
