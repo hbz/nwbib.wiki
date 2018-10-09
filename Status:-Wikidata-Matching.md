@@ -146,35 +146,34 @@ GSW der Notationen 35, 36, 96, 97, 99 werden automatisch gematcht. Das Verfahren
 
 ## Qualität des erfolgten Matchings
 
-Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die 25 (Stand 2018-10-02) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv):
+Wir gehen davon aus, dass der allergrößte Teil der Matchings korrekt ist. Ab einem Matching Score von weniger als 35 Punkten finden sich allerdings zweifelhafte Matchings, so dass hier auch einmal geschaut werden muss und evtl. Anpassungen an Wikidata und/oder den Aleph-Daten vorgenommen werden müssen. Hier sind die 25 (Stand 2018-10-02) Strings mit einem Score von weniger als 35 Punkten  ([Quelle](http://stats.lobid.org/scoreCoverageCsv_alleWerte.csv)):
 
 ```csv
-     17 Heddinghausen  Preußisch Oldendorf|99 ,"26,855623",Q798710
-      3 Petershagen Gernheim|99 ,"24,489777",Q2042265
-      2 Klein Vernich|99 ,"24,148233",Q1319918
-      3 Herne Holsterhausen|99 ,"23,69178",Q834265
-      8 Holsterhausen  Herne|99 ,"23,69178",Q834265
-     35 Förde  Lennestadt|99 ,"22,672707",Q1546105
-     31 Burbach  Siegen Wittgenstein|99 ,"22,481035",Q1625527
-      2 Senne II|99 ,"22,469162",Q2271193
-      6 Ober Rödinghausen|99 ,"22,012714",Q1661576
-      1 Kreuztal Langenau|99 ,"21,8439",Q1017351
-      2 Langenau  Kreuztal|99 ,"21,8439",Q1017351
-     72 Altena  Westf|99 ,"20,008686",Q1157435
-      1 Nordhagen|99 ,"19,314178",Q257474
-      1 Sudhagen|99 ,"19,314178",Q257474
-     12 Gernheim|99 ,"18,353443",Q2042265
-      1 Liemke|99 ,"18,353443",Q2244792
-      2 Kleusheim|99 ,"18,24863",Q437316
-      3 Velpe|99 ,"18,24863",Q2512628
-      7 Bielefeld Gadderbaum|99 ,"17,531101",Q23559794
-      2 Eßhoff|99 ,"15,024708",Q1368836
-      9 Großburlo|99 ,"11,652989",Q23835486
-      1 Behringhausen|99 ,"11,643241",Q151243
-     11 Hasslinghausen|99 ,"11,643241",Q1592134
-      7 Kirchende|99 ,"9,887161",Q1506575
-     11 Gadderbaum|99 ,"8,527262",Q23559794
-
+17 Heddinghausen  Preußisch Oldendorf|99 ,26.855623,Q798710
+ 3 Petershagen Gernheim|99 ,24.489777,Q2042265
+ 2 Klein Vernich|99 ,24.148233,Q1319918
+ 3 Herne Holsterhausen|99 ,23.69178,Q834265
+ 8 Holsterhausen  Herne|99 ,23.69178,Q834265
+35 Förde  Lennestadt|99 ,22.672707,Q1546105
+31 Burbach  Siegen Wittgenstein|99 ,22.481035,Q1625527
+ 2 Senne II|99 ,22.469162,Q2271193
+ 6 Ober Rödinghausen|99 ,22.012714,Q1661576
+ 1 Kreuztal Langenau|99 ,21.8439,Q1017351
+ 2 Langenau  Kreuztal|99 ,21.8439,Q1017351
+72 Altena  Westf|99 ,20.008686,Q1157435
+ 1 Nordhagen|99 ,19.314178,Q257474
+ 1 Sudhagen|99 ,19.314178,Q257474
+12 Gernheim|99 ,18.353443,Q2042265
+ 1 Liemke|99 ,18.353443,Q2244792
+ 2 Kleusheim|99 ,18.24863,Q437316
+ 3 Velpe|99 ,18.24863,Q2512628
+ 7 Bielefeld Gadderbaum|99 ,17.531101,Q23559794
+ 2 Eßhoff|99 ,15.024708,Q1368836
+ 9 Großburlo|99 ,11.652989,Q23835486
+ 1 Behringhausen|99 ,11.643241,Q151243
+11 Hasslinghausen|99 ,11.643241,Q1592134
+ 7 Kirchende|99 ,9.887161,Q1506575
+11 Gadderbaum|99 ,8.527262,Q23559794
 ```
 
 
