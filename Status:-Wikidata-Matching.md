@@ -116,7 +116,7 @@ Für die Notationen 10, 14, 37 scheint ein Matching nicht sinnvoll, weil entwede
 
 Bei einigen Notationen (28, 52, 54, 72, 74) werden nur wenige unterschiedliche Textstrings bei den GSW verwendet, so dass ein manuelles Matching sinnvoll ist. Das Matching wurde auch teilweise bereits vorbereitet, siehe https://github.com/hbz/lobid-resources/issues/764#issuecomment-373403493 ff.
 
-Status: noch nicht umgesetzt, https://github.com/hbz/lobid-resources/issues/880
+Status: umgesetzt, siehe https://github.com/hbz/lobid-resources/issues/880
 
 # Automatisches Matching
 
