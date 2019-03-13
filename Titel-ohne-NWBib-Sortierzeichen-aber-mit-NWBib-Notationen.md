@@ -1,4 +1,4 @@
-*Ende 2015 wurde einmal nach einer monatlich aktualisierten Liste der Titel mit 700n aber ohne NWBib-Sortierzeichen in 078n gefragt. Zusaätzlich gab es Anforderungen, diese Titel nach Informationen aus 070b, 070 und 070a (korrigierende/katalogisierende/liefernde Institution) zu filtern. Die Informationen aus diesen Feldern wurden deshalb in den lobid-Daten ergänzt, damit sie über die API tagesaktuell abfragbar sind. Hier eine Überblick über relevante Abfragen.*
+*Ende 2015 wurde einmal nach einer monatlich aktualisierten Liste der Titel mit 700n aber ohne NWBib-Sortierzeichen in 078n gefragt. Zusätzlich gab es Anforderungen, diese Titel nach Informationen aus 070b, 070 und 070a (korrigierende/katalogisierende/liefernde Institution) zu filtern. Die Informationen aus diesen Feldern wurden deshalb in den lobid-Daten ergänzt, damit sie über die API tagesaktuell abfragbar sind. Hier eine Überblick über relevante Abfragen.*
 
 ## 1. Titel ohne NWBib-Sortierzeichen aber mit mindestens einer NWBib-Notation
 
