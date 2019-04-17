@@ -89,7 +89,7 @@ Ergebnis (365.ttl):
 
 <https://nwbib.de/spatial#Q365> a skos:Concept ;
 	<http://id.loc.gov/ontologies/bibframe/source> <https://nwbib.de/spatial> ;
-	skos:prefLabel "Köln"@de ;
+	rdfs:label "Köln"@de ;
 	skos:altLabel "Kölle"@de ;
 	foaf:focus wd:Q365 ;
 	<http://example.org/broaderLabel> "Regierungsbezirk Köln"@de .
