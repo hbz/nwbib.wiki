@@ -174,8 +174,7 @@ frame.json:
 Das Ergebnis sieht ziemlich gut aus. Zwei Dinge fallen auf:
 
 - Der Kontext muss für den Geoindex entfernt bzw. ausgelagert werden.
-- Sonderzeichen sind nicht optimal kodiert (oder?)
-
+- Durch den ttl-nt-Schritt mit rapper sind die Sonderzeichen nicht optimal kodiert
 
 ```json
 {
