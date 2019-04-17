@@ -171,6 +171,12 @@ frame.json:
 
 # Ergebnis
 
+Das Ergebnis sieht ziemlich gut aus. Zwei Dinge fallen auf:
+
+- Der Kontext muss für den Geoindex entfernt bzw. ausgelagert werden.
+- Sonderzeichen sind nicht optimal kodiert (oder?)
+
+
 ```json
 {
   "@context": {
