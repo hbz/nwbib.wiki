@@ -1,8 +1,8 @@
 # Schritt 1: SPARQL Query
 
-:exclamation: **Achtung: Leider bringt die direkte Abfrage des Wikidata-SPARQL-Endoints nicht alle Ergebnisse zurück ohne eine Fehlermeldung zu liefern** :exclamation: (siehe auch https://phabricator.wikimedia.org/T211178)
+:exclamation:**Achtung: Leider bringt die direkte Abfrage des Wikidata-SPARQL-Endoints nicht alle Ergebnisse zurück ohne eine Fehlermeldung zu liefern**:exclamation: (siehe auch https://phabricator.wikimedia.org/T211178)
 
-Beispielhaft beschränke ich hier mit `FILTER (?wikidataUri in (wd:Q365))` die Query auf Q365.
+Beispielhaft beschränke ich hier (mit `FILTER (?wikidataUri in (wd:Q365))`) die Query auf Q365.
 
 ```sparql
 $ curl -H "Accept: text/turtle" -G "https://query.wikidata.org/sparql" --data-urlencode query='
