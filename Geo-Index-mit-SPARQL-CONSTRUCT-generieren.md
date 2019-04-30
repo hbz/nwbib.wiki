@@ -171,10 +171,11 @@ frame.json:
 
 # Ergebnis
 
-Das Ergebnis sieht ziemlich gut aus. Zwei Dinge fallen auf:
+Das Ergebnis sieht ziemlich gut aus. Einige Dinge fallen auf:
 
 - Der Kontext muss für den Geoindex entfernt bzw. ausgelagert werden.
 - Durch den ttl-nt-Schritt mit rapper sind die Sonderzeichen nicht optimal kodiert
+- Das `@graph` sollte noch entfernt werden (geht aber glaube ich auch direkt mit der jsonld-java library, wenn ich das richtig in Erinnerung habe)
 
 ```json
 {
