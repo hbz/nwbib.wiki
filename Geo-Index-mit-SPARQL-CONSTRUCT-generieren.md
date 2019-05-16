@@ -182,6 +182,7 @@ Das Ergebnis sieht ziemlich gut aus. Einige Dinge fallen auf:
   "@context": {
     "type": "@type",
     "id": "@id",
+    "label": "http://www.w3.org/2000/01/rdf-schema#label",
     "alias": {
       "@id": "http://www.w3.org/2004/02/skos/core#altLabel",
       "@language": "de"
@@ -224,7 +225,7 @@ Das Ergebnis sieht ziemlich gut aus. Einige Dinge fallen auf:
       "locatedIn": "Regierungsbezirk K\\u00F6ln",
       "source": {
         "id": "https://nwbib.de/spatial",
-        "http://www.w3.org/2000/01/rdf-schema#label": "Raumsystematik der Nordrhein-Westf\\u00E4lischen Bibliographie"
+        "label": "Raumsystematik der Nordrhein-Westf\\u00E4lischen Bibliographie"
       },
       "label": "K\\u00F6ln",
       "alias": "K\\u00F6lle",
