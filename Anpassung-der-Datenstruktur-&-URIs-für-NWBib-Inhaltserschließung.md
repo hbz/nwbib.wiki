@@ -11,6 +11,7 @@
 - `spatial.id` nutzt `https://nwbib.de/spatial#` als namespace anstatt `http://purl.org/lobid/nwbib-spatial#`
 -  `spatial.source` ist dementsprechend `https://nwbib.de/spatial`
 - Aus Wikidata werden nach wie vor die URI, die Typen und die Geokoordinaten (wo vorhanden) ergänzt. Diese Informationen befinden sich im `focus`-Objekt.
+- Das Feld `coverage` wird mit der Zeit wegfallen, weil es die alten unkontrollierten Strings enthält
 
 # Beispiel
 
