@@ -7,7 +7,7 @@
 
 ## NWBib-Ortssystematik
 
-- *Alle* Ortsschlagwörter sind jetzt im `spatial`-Array (und nicht mehr in `subject`)
+- *Alle* Ortsschlagwörter sind jetzt im `spatial`-Array (und nicht mehr teilweise in `subject`)
 - `spatial.id` nutzt `https://nwbib.de/spatial#` als namespace anstatt `http://purl.org/lobid/nwbib-spatial#`
 -  `spatial.source` ist dementsprechend `https://nwbib.de/spatial`
 - Aus Wikidata werden nach wie vor die URI, die Typen und die Geokoordinaten (wo vorhanden) ergänzt. Diese Informationen befinden sich im `focus`-Objekt.
