@@ -22,6 +22,9 @@ Zur Veranschaulichung, hier Snippets von [HT017150239](http://lobid.org/resource
 ```json
 {
    "id":"http://lobid.org/resources/HT017150239#!",
+   "coverage":[
+      "Münster <Westfalen> | 99"
+   ],
    "subject":[
       {
          "id":"http://purl.org/lobid/nwbib-spatial#n05",
