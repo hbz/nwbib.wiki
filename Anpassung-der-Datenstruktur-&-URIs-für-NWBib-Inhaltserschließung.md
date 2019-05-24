@@ -1,3 +1,8 @@
+***
+**:exclamation: Die hier dokumentierten Änderungen werden am Montag, den 3. Juni in [lobid-resources](https://lobid.org/resources) produktiv geschaltet.:exclamation:**
+***
+
+
 # Überblick der Änderungen
 
 ## NWBib-Sachsystematik
