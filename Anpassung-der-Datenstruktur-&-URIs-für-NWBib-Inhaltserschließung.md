@@ -1,5 +1,5 @@
 ***
-**:exclamation: Die hier dokumentierten Änderungen werden am Montag, den 3. Juni in [lobid-resources](https://lobid.org/resources) produktiv geschaltet.:exclamation:**
+**:exclamation: Die hier dokumentierten Änderungen wurden am Montag, den 3. Juni in [lobid-resources](https://lobid.org/resources) produktiv geschaltet.:exclamation:**
 ***
 
 
