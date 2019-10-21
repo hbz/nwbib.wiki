@@ -1,4 +1,4 @@
-*Für ENde November 2019 ist der Umstieg der Katalogisierung bei der Sacherschließung mit der NWBib-[Sachsystematik](https://nwbib.de/subjects) und -[Ortssystematik](https://nwbib.de/spatial) geplant. Das neue Verfahren sieht wie folgt aus.*
+*Für Ende November 2019 ist der Umstieg der Katalogisierung bei der Sacherschließung mit der NWBib-[Sachsystematik](https://nwbib.de/subjects) und -[Ortssystematik](https://nwbib.de/spatial) geplant. Das neue Verfahren sieht wie folgt aus.*
 
 1. Aufruf von https://nwbib.de/spatial (Orte) oder https://nwbib.de/subjects (Sachthemen).
 2. Filtern der Klassifikation durch Eingabe einer Notation oder eines Suchworts in das "Filtern"-Fenster
