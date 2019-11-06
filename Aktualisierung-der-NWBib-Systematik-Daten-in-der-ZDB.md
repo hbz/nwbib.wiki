@@ -1,7 +1,7 @@
-[Knapp 14.000 NWBib-Titel mit einer Orts- oder Sachnotation](https://lobid.org/resources/search?q=spatial.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fspatial%22+OR+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014846970%23%21%22+AND+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22) stammen aus der Zeitschriftendatenbank und müssen folglich dort aktualisiert werden. 
+Es gibt [etwa 12.500 NWBib-Titel mit einer Orts- oder Sachnotation, die aus der ZDB kommen](https://lobid.org/resources/search?q=spatial.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fspatial%22+OR+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014846970%23%21%22+AND+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22).
 
 ## Beispiel
-HT015041175 bzw. ZDB-ID 2276385-5
+[HT015041175](https://lobid.org/resources/HT015041175) bzw. ZDB-ID [2276385-5](http://ld.zdb-services.de/resource/2276385-5):
 
 ### Vorher (ZDB-MARC21)
 ```xml
@@ -16,9 +16,22 @@ HT015041175 bzw. ZDB-ID 2276385-5
 
 ```xml
 <datafield tag="084" ind1=" " ind2=" ">
-  <subfield code="a">Q365 Köln</subfield>
-  <subfield code="a">N794010 Einzelne Hochschulen</subfield>
+  <subfield code="a">Köln</subfield>
+  <subfield code="0">https://nwbib.de/spatial#Q365</subfield>
+  <subfield code="2">nwbib</subfield>
+</datafield>
+
+<datafield tag="084" ind1=" " ind2=" ">
+  <subfield code="a">Einzelne Hochschulen</subfield>
+  <subfield code="0">https://nwbib.de/subjects#N794010</subfield>
   <subfield code="2">nwbib</subfield>
 </datafield>
 ```
 
+# Format der Update-Datei
+
+Wir könnten – angelehnt an die Update-Datei für hbz01 – folgendes liefern. Zwei tab-separierte Spalten mit den Werten in der zweiten Spalte in Anführungszeichen und kommasepariert:
+
+```tsv
+2276385-5	"Köln$$0https://nwbib.de/spatial#Q365", "Einzelne Hochschulen$$0https://nwbib.de/subjects#N794010"
+```
