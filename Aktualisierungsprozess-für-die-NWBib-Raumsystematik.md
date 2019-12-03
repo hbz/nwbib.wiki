@@ -11,8 +11,8 @@ Für die Aktualisierung der Datei inklusive Begutachtungsprozess schlagen wir fo
 
 1. Eine oder beide Quellen der Systematik wurden angepasst.
 2. Die Anpassungen werden a) in einem Branch umgesetzt und b) im Test-Sytem aufgesetzt.
-3. Ein Link zum Testsystem und dem Diff der SKOS-Datei wird an die NWBib-Redaktion via Mailingliste geschickt.
-4. Sobald die NWBib-Redaktion die Änderungen positiv begutachtet hat, werden die Änderungen im Produktivsystem eingespielt. Falls die Begutachtung negativ ist, beginnt das Verfahren bei 1.), d.h. die Fehler in den Quellen werden korrigiert.
+3. Ein Link zum Testsystem und dem Diff der SKOS-Datei wird an die NWBib-Redaktion geschickt über diese beiden Mail-Adressen geschickt: nwbib@ulb.hhu.de und nwbib.ulb@uni-muenster.de
+4. Die Begutachtung erfolgt arbeitsteilig. Sobald die NWBib-Redaktion die Änderungen positiv begutachtet hat, werden die Änderungen im Produktivsystem eingespielt. Falls die Begutachtung negativ ist, beginnt das Verfahren bei 1.), d.h. die Fehler in den Quellen werden korrigiert.
 
 # Fragen
 
