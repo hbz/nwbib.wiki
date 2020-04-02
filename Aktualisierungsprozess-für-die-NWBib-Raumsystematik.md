@@ -22,13 +22,13 @@ Reicht die Begutachtung eines Redaktionsmitglieds aus? Müssen sich die Kolleg\*
 
 Es haben sich einige Unzulänglichkeiten mit dem skizzierten Verfahren gezeigt.
 
-* Es gibt keine automatisiertes Verfahren, dass Änderungen im Testsystem aufsetzt 2.), sobald sich in Wikidata etwas geändert hat 1.).
+* Es gibt kein automatisiertes Verfahren, das Änderungen im Testsystem aufsetzt (2.), sobald sich in Wikidata etwas geändert hat (1.).
 * Neue IDs werden zeitnah für die Katalogisierung gebraucht. Teilweise wurden neue URIs bereits verwendet, bevor sie in der Systematik ergänzt wurden (siehe https://github.com/hbz/nwbib/issues/515).
 
 Um diese Probleme zu adressieren, schlagen wir folgendes Verfahren für die Ergänzung eines neuen Ortes in der Systematik vor:
 
-1. NWBib-Redakteur\*in entscheidet sich für die Ergänzung eines Ortes und ergänzen eine Aussage mit [NWBib ID (P6814)](https://www.wikidata.org/wiki/Property:P6814) bei dem entsprechenden Wikidata-Eintrag.
-2. Redakteur\*in stößt einen Neuaufbau der Systematik im Testsystem an https://test.nwbib.de/spatial (Da die Wikidata-Schnittstelle erst mit zeitlichem Verzug aktualisiert wird, werden die Änderungen teilweise erst am nächsten Tag sichtbar.)
+1. NWBib-Redakteur\*in entscheidet sich für die Ergänzung eines Ortes und ergänzt eine Aussage mit [NWBib ID (P6814)](https://www.wikidata.org/wiki/Property:P6814) bei dem entsprechenden Wikidata-Eintrag.
+2. Redakteur\*in stößt einen Neuaufbau der Systematik im Testsystem an: https://test.nwbib.de/spatial (Da die Wikidata-Schnittstelle erst mit zeitlichem Verzug aktualisiert wird, werden die Änderungen teilweise erst am nächsten Tag sichtbar.)
 3. Redakteur\*in kopiert Feldinhalt aus der Test-Systematik nach Aleph.
 4. Ein automatischer Test benachrichtigt das lobid-Team, dass die Systematik erweitert wurde.
 5. lobid-Team aktualisiert die Systematik im Produktionssystem. Bei möglicherweise unerwünschten Auswirkungen wird vorher die NWBib-Redaktion konsultiert.
