@@ -33,5 +33,5 @@ Um diese Probleme zu adressieren, schlagen wir folgendes Verfahren für die Erg�
 4. Ein automatischer Test benachrichtigt das lobid-Team, dass die Systematik erweitert wurde.
 5. lobid-Team aktualisiert die Systematik im Produktionssystem. Bei möglicherweise unerwünschten Auswirkungen wird vorher die NWBib-Redaktion konsultiert.
 
-Der Vorteil bei diesem Ansatz ist, dass die Aktualisierung der Systematik stattfindet, nachdem die neue Systematikstelle bereits in hbz01 verwendet wurde. Somit befinden sich in der Systematik immer und nur jene Stellen, die tatsächlich verwendet werden. 
+Der Vorteil bei diesem Ansatz ist, dass die Aktualisierung der Systematik stattfindet, nachdem die neue Systematikstelle bereits in hbz01 verwendet wurde. Somit befinden sich in der Systematik immer und nur jene Stellen, die tatsächlich verwendet werden. Um das Verfahren einführen zu können, müsste lediglich die Möglichkeit ergänzt werden, dass NWBib-Redakteur\*innen die Systematik im Testsystem neu generieren können. 
  
