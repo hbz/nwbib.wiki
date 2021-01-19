@@ -1,9 +1,11 @@
 # Hintergrund
 
-Die aktuelle NWBib-Raumsystematik findet sich stets unter https://nwbib.de/spatial, die zugrundeliegende SKOS-Datei unter https://nwbib.de/spatial.ttl. Sie wird aus zwei Quellen generiert:
+Die Webseite der NWBib-Raumsystematik findet sich unter https://nwbib.de/spatial, die zugrundeliegenden strukturierten SKOS-Daten unter https://nwbib.de/spatial.ttl. Die aktuelle Raumsystematik wird aus zwei Quellen generiert:
 
-1. eine manuell gepflegten SKOS-Konfigurationsdatei mit a) den Top-Level-Konzepten, b) jenen hierarchischen Beziehungen, die sich nicht in Wikidata abbilden lassen und c) Einträgen, die abweichend von den Wikidata-Datenb erfasst werden müssen: https://github.com/hbz/nwbib/blob/master/conf/nwbib-spatial-conf.ttl
-2. Aus den Wikidata-Einträgen mit der Property [P6814 NWBib-ID](https://www.wikidata.org/wiki/Property:P6814) inklusive – wenn vorhanden – Qualifier [P4900 Übergeordneter Begriff](https://www.wikidata.org/wiki/Property:P4900): https://w.wiki/Bui
+1. aus einer manuell gepflegten SKOS-Konfigurationsdatei mit a) den Top-Level-Konzepten, b) jenen hierarchischen Beziehungen, die sich nicht in Wikidata abbilden lassen und c) Einträgen, die abweichend von den Wikidata-Datenb erfasst werden müssen: https://github.com/hbz/nwbib/blob/master/conf/nwbib-spatial-conf.ttl
+2. aus den Wikidata-Einträgen mit der Property [P6814 NWBib-ID](https://www.wikidata.org/wiki/Property:P6814) inklusive – wenn vorhanden – Qualifier [P4900 Übergeordneter Begriff](https://www.wikidata.org/wiki/Property:P4900): https://w.wiki/Bui
+
+Die Angaben in der Konfigurationsdatei (1.) überschreiben jene aus Wikidata (2.), sollte de Beschreibung eines Ort in beiden auftauchen.
 
 # Update-Prozess
 
