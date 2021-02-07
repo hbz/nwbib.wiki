@@ -17,7 +17,7 @@
 - [Anpassung der Datenstruktur & URIs für NWBib Inhaltserschließung](https://github.com/hbz/nwbib/wiki/Anpassung-der-Datenstruktur-&-URIs-f%C3%BCr-NWBib-Inhaltserschlie%C3%9Fung)
 - [Geo-Index mit SPARQL CONSTRUCT generieren](https://github.com/hbz/nwbib/wiki/Geo-Index-mit-SPARQL-CONSTRUCT-generieren)
 - [Das Wikidata-Matchingverfahren](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren)
-- [Status des Wikidata-NMatchings](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching)
+- [Status des Wikidata-Matchings](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching)
 - [Aktualisierung der NWBib Systematik Daten in der ZDB](https://github.com/hbz/nwbib/wiki/Aktualisierung-der-NWBib-Systematik-Daten-in-der-ZDB)
 
  
