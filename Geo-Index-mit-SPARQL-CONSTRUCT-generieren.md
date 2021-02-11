@@ -167,7 +167,7 @@ frame.json:
 }
 ```
 
-`$ jsonld frame -f frame.json 365.json > 365.jsonld
+`$ jsonld frame -f frame.json 365.json > 365.jsonld`
 
 # Ergebnis
 
