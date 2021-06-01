@@ -12,7 +12,7 @@ Die Angaben in der Konfigurationsdatei (1.) überschreiben jene aus Wikidata (2.
 Für die Aktualisierung der Datei inklusive Begutachtungsprozess wir der folgende Prozess anvisiert:
 
 1. NWBib-Redakteur\*in entscheidet sich für die Ergänzung eines Ortes und ergänzt eine Aussage mit [NWBib ID (P6814)](https://www.wikidata.org/wiki/Property:P6814) bei dem entsprechenden Wikidata-Eintrag.
-2. Redakteur\*in stößt einen Neuaufbau der Systematik im Testsystem an: https://test.nwbib.de/spatial (Da die Wikidata-Schnittstelle erst mit zeitlichem Verzug aktualisiert wird, werden die Änderungen teilweise erst am nächsten Tag sichtbar.)
+2. Redakteur\*in stößt einen Neuaufbau der Systematik im Testsystem an: https://test.nwbib.de/spatial (Da die Wikidata-Schnittstelle erst mit zeitlichem Verzug aktualisiert wird, funktioniert dieser Neuaufbau der Systematik im Testsystem teilweise erst am nächsten Tag.)
 3. Redakteur\*in kopiert Feldinhalt aus der Test-Systematik nach Aleph.
 4. Ein automatischer Test benachrichtigt das lobid-Team, dass die Systematik erweitert wurde.
 5. lobid-Team aktualisiert die Systematik im Produktionssystem. Bei möglicherweise unerwünschten Auswirkungen wird vorher die NWBib-Redaktion konsultiert.
