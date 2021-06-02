@@ -5,7 +5,7 @@
 - [Titel ohne NWBib Sortierzeichen aber mit NWBib Notationen](https://github.com/hbz/nwbib/wiki/Titel-ohne-NWBib-Sortierzeichen-aber-mit-NWBib-Notationen)
 - [Wikidata-Bearbeiter\*innen aus dem NWBib-Umfeld](https://github.com/hbz/nwbib/wiki/Wikidata-Bearbeiter*innen-aus-dem-NWBib-Umfeld)
 
-## Projekt zur Erweiterung der Systematik und Migration nach Wikidata
+## Projekt zur Erweiterung der Raumsystematik und Migration nach Wikidata
 
 ### Vorarbeiten/Konzeptuelles
  
