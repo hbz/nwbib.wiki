@@ -21,3 +21,13 @@ Der Vorteil bei diesem Ansatz ist, dass die Aktualisierung der Systematik stattf
 
 Momentan sind die Schritte 1. bis 3. umgesetzt. Die Benachrichtigung über Änderungen, um den Neuafbau der Systematik zu starten findet derzeit noch über E-Mail statt.
  
+# Technischer Workflow zur Aktualisierung
+
+Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Begutachtung der Änderungen:
+
+1. @acka47 generiert die Änderungen lokal:
+    `rm -rf ./data ; rm conf/wikidata.json ; sbt "runMain SpatialToSkos" ; cp conf/nwbib-spatial.ttl ../lobid-vocabs/nwbib/`
+2. Begutachtung des diff im lokalen lobid-vocabs-Repo
+3. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
+4. Push der Änderungen in den `master`-Branch von lobid-Vocabs
+5. Benachrichtigung von @fsteeg, die Änderungen zu deployen.
