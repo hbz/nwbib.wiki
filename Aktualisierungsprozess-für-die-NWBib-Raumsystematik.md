@@ -25,9 +25,10 @@ Momentan sind die Schritte 1. bis 3. umgesetzt. Die Benachrichtigung über Ände
 
 Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Begutachtung der Änderungen:
 
-1. @acka47 generiert die Änderungen lokal:
+1. Ticket öffnen ([#542](https://github.com/hbz/nwbib/issues/542))
+2. @acka47 generiert die Änderungen lokal:
     `rm -rf ./data ; rm conf/wikidata.json ; sbt "runMain SpatialToSkos" ; cp conf/nwbib-spatial.ttl ../lobid-vocabs/nwbib/`
-2. Begutachtung des diff im lokalen lobid-vocabs-Repo
-3. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
-4. Push der Änderungen in den `master`-Branch von lobid-Vocabs
-5. Benachrichtigung von @fsteeg, die Änderungen zu deployen.
+3. Begutachtung des diff im lokalen lobid-vocabs-Repo
+4. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
+5. Push der Änderungen in den `master`-Branch von lobid-Vocabs
+6. Ticket @fsteeg zuweisen zum Deployen der Änderungen.
