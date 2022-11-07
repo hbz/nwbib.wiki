@@ -34,3 +34,4 @@ Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Beguta
 4. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
 5. Push der Änderungen in den `master`-Branch von lobid-Vocabs
 6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen.
+7. Nach Deployment: Mail an Liste und Schließen des Tickets
