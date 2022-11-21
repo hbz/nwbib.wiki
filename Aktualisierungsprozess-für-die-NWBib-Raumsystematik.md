@@ -33,5 +33,5 @@ Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Beguta
 3. Begutachtung des diff im lokalen lobid-vocabs-Repo
 4. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
 5. Push der Änderungen in den `master`-Branch von lobid-Vocabs
-6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen.
+6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen bzw. `sol@quaoar1:~/git/nwbib$ rm -rf target/universal/stage/data/elasticsearch/ ; sh restart.sh nwbib`, warten auf `Listening for HTTP on /0.0.0.0:8000` im log: `tail -f target/universal/stage/logs/application.log`
 7. Nach Deployment: Mail an Liste und Schließen des Tickets
