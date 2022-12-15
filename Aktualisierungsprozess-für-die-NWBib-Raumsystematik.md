@@ -27,6 +27,7 @@ Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Beguta
 
 1. Ticket öffnen ([#542](https://github.com/hbz/nwbib/issues/542))
 2. `cd lobid-vocabs`; `git checkout master`; `git pull origin master`
+2. I das nwbib-Verzeichnis wechseln, master auschecken und origin pullen
 2. lokal die Änderungen generieren:
     `rm -rf ./data ; rm conf/wikidata.json ; sbt "runMain SpatialToSkos" ; cp conf/nwbib-spatial.ttl ../lobid-vocabs/nwbib/`
    * Voraussetzungen: Java 8 (`$ sudo apt install openjdk-8-jdk`, `$ sudo update-alternatives --config java`) und sbt ([Installation](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html#Ubuntu+and+other+Debian-based+distributions))
