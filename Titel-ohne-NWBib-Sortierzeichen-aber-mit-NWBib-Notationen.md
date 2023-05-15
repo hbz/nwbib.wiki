@@ -3,8 +3,8 @@
 ## 1. Titel ohne NWBib-Sortierzeichen aber mit mindestens einer NWBib-Notation
 
 1. [Alle Titel ohne NWBib-Sortierzeichen aber mit mindestens einer NWBib-Notation](https://lobid.org/resources/search?q=subject.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects%22+OR+_exists_%3Aspatial+AND+NOT+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22)
-2. [Alle Titel aus 1.), die eine als letztes modifizierende Institution angegeben haben](https://lobid.org/resources/search?q=subject.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects%22+OR+_exists_%3Aspatial+AND+NOT+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3AdescribedBy.modifiedBy.id)
-3. [Alle Titel aus 1.), die keine als letztes modifizierende Institution angegeben haben aber eine katalogisierende Institution](https://lobid.org/resources/search?q=subject.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects%22+OR+_exists_%3Aspatial+AND+NOT+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+NOT+_exists_%3AdescribedBy.modifiedBy+AND+_exists_%3AdescribedBy.sourceOrganization.id)
+2. [Alle Titel aus 1.), die eine als letztes modifizierende Institution angegeben haben](https://lobid.org/resources/search?q=subject.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects%22+OR+_exists_%3Aspatial+AND+NOT+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+_exists_%3AdescribedBy.resultOf.object.modifiedBy.id)
+3. [Alle Titel aus 1.), die keine als letztes modifizierende Institution angegeben haben aber eine katalogisierende Institution](https://lobid.org/resources/search?q=subject.source.id%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects%22+OR+_exists_%3Aspatial+AND+NOT+inCollection.id%3A%22http%3A%2F%2Flobid.org%2Fresources%2FHT014176012%23%21%22+AND+NOT+_exists_%3AdescribedBy.modifiedBy+AND+_exists_%3AdescribedBy.resultOf.object.sourceOrganization.id)
 
 ## 2. Als letztes von NWBib-Redaktionsbibliotheken modifizierte Titel
 
