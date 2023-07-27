@@ -24,9 +24,10 @@ Titel aus 1.3,
 ## Erläuterungen
 
 Die hier genutzten relevanten Abfragen sind:
-- Titel, in denen die NWBib-Orts- oder Sachsystematik genutzt wird: `subject.source.id:("https://nwbib.de/subjects" OR _exists_:spatial)`
+- Titel, die in der Alma-NZ sind: `inCollection.id:"http://lobid.org/organisations/DE-655#!"`
+- Titel, in denen die NWBib-Orts- oder Sachsystematik genutzt wird: `subject.source.id:"https://nwbib.de/subjects" OR spatial.source.id:"https://nwbib.de/spatial"`
 - Titel, die _nicht_ der NWBib zugerechnet sind (d.h. ohne `078n`): `NOT inCollection.id:"http://lobid.org/resources/HT014176012#!"`
 - Titel mit Angabe einer modifizierenden Instution: `_exists_:describedBy.resultOf.object.modifiedBy.id`
 - Titel mit Angabe einer katalogisierenden institution: `_exists_:describedBy.resultOf.object.sourceOrganization.id`
 - Titel, die von einer bestimmten Institution zuletzt modifiziert wurden: `describedBy.resultOf.object.modifiedBy.id:"http://lobid.org/organisations/{isil}#!"`, z.B. `describedBy.modifiedBy.id:"http://lobid.org/organisations/DE-5#!"`
-- Titel, die keine modifizierende Institution besitzen und von einer bestimmten Institution zuletzt modifiziert wurden: `NOT _exists_:describedBy.resultOf.object.modifiedBy AND describedBy.sourceOrganization.id:"http://lobid.org/organisations/{isil}#!"`, z.B. `NOT _exists_:describedBy.resultOf.object.modifiedBy AND describedBy.sourceOrganization.id:"http://lobid.org/organisations/DE-5#!"`
+- Titel, die keine modifizierende Institution besitzen und von einer bestimmten Institution erstellt wurden: `NOT _exists_:describedBy.resultOf.object.modifiedBy AND describedBy.sourceOrganization.id:"http://lobid.org/organisations/{isil}#!"`, z.B. `NOT _exists_:describedBy.resultOf.object.modifiedBy AND describedBy.sourceOrganization.id:"http://lobid.org/organisations/DE-5#!"`
