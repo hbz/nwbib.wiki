@@ -3,6 +3,7 @@
 - [Sacherschließung mit einer NWBib Systematik](https://github.com/hbz/nwbib/wiki/Sacherschlie%C3%9Fung-mit-einer-NWBib-Systematik)
 - [Aktualisierungsprozess für die NWBib Raumsystematik](https://github.com/hbz/nwbib/wiki/Aktualisierungsprozess-f%C3%BCr-die-NWBib-Raumsystematik)
 - [Titel ohne NWBib Sortierzeichen aber mit NWBib Notationen](https://github.com/hbz/nwbib/wiki/Titel-ohne-NWBib-Sortierzeichen-aber-mit-NWBib-Notationen)
+- **NEU** [Titel mit fehlerhaften NWBib Notationen](https://github.com/hbz/nwbib/wiki/Titel-mit-fehlerhaft-erfassten-Sach%E2%80%90-und-Raumklassifikationen)
 - [Wikidata-Bearbeiter\*innen aus dem NWBib-Umfeld](https://github.com/hbz/nwbib/wiki/Wikidata-Bearbeiter*innen-aus-dem-NWBib-Umfeld)
 
 ## Projekt zur Erweiterung der Raumsystematik und Migration nach Wikidata
