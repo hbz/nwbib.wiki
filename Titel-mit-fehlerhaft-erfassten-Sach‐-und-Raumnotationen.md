@@ -1,4 +1,4 @@
-Wenn bei NWBib Titeln Sach- oder Raumnotationen falsch erfasst werden, führt es dazu dass keine passenden Labels übernommen werden können.
+Wenn bei NWBib Titeln Sach- oder Raumnotationen falsch erfasst werden, führt es dazu, dass keine passenden Labels übernommen werden können.
 
 Mit dieser Abfrage kann man nach diese fehlerhaften Titel suchen: https://nwbib.de/search?location=&q=subject.label%3A%22https%3A%2F%2Fnwbib.de%2Fsubjects*%22+OR+spatial.label%3A%22https%3A%2F%2Fnwbib.de%2Fspatial*%22
 
