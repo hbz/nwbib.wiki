@@ -1,3 +1,7 @@
+Dominik_Rafael_Faber:
+- [Beiträge](https://www.wikidata.org/w/index.php?title=Special:Contributions/Dominik_Rafael_Faber&limit=500)
+- [Anzahl der Beiträge](https://www.wikidata.org/w/api.php?action=query&list=users&ususers=Dominik_Rafael_Faber&usprop=editcount) 
+
 Nwbibduesseldorf:
 - [Beiträge](https://www.wikidata.org/w/index.php?title=Special:Contributions/Nwbibduesseldorf&limit=500)
 - [Anzahl der Beiträge](https://www.wikidata.org/w/api.php?action=query&list=users&ususers=nwbibduesseldorf&usprop=editcount) 
