@@ -7,19 +7,19 @@
 - [Umgang mit Wikidata‐Item‐Merges](https://github.com/hbz/nwbib/wiki/Umgang-mit-Wikidata%E2%80%90Item%E2%80%90Merges)
 - [Wikidata-Bearbeiter\*innen aus dem NWBib-Umfeld](https://github.com/hbz/nwbib/wiki/Wikidata-Bearbeiter*innen-aus-dem-NWBib-Umfeld)
 
-## Projekt zur Erweiterung der Raumsystematik und Migration nach Wikidata
+## Archiv
 
-### Vorarbeiten/Konzeptuelles
+### Projekt zur Erweiterung der Raumsystematik und Migration nach Wikidata
+
+#### Vorarbeiten/Konzeptuelles
  
 - [Neukonzeption der Raumsystematik](https://github.com/hbz/nwbib/wiki/Neukonzeption-der-Raumsystematik)
 - [Raumnotationen und Ortsangaben](https://github.com/hbz/nwbib/wiki/Raumnotationen-und-Ortsangaben)
 
-###  Konkrete Umsetzung
+####  Konkrete Umsetzung
 
 - [Anpassung der Datenstruktur & URIs für NWBib Inhaltserschließung](https://github.com/hbz/nwbib/wiki/Anpassung-der-Datenstruktur-&-URIs-f%C3%BCr-NWBib-Inhaltserschlie%C3%9Fung)
 - [Geo-Index mit SPARQL CONSTRUCT generieren](https://github.com/hbz/nwbib/wiki/Geo-Index-mit-SPARQL-CONSTRUCT-generieren)
 - [Das Wikidata-Matchingverfahren](https://github.com/hbz/nwbib/wiki/Wikidata-Matchingverfahren)
 - [Status des Wikidata-Matchings](https://github.com/hbz/nwbib/wiki/Status:-Wikidata-Matching)
 - [Aktualisierung der NWBib Systematik Daten in der ZDB](https://github.com/hbz/nwbib/wiki/Aktualisierung-der-NWBib-Systematik-Daten-in-der-ZDB)
-
- 
