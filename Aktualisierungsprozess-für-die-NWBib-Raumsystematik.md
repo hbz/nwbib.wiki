@@ -30,9 +30,9 @@ Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Beguta
 2. `cd ../nwbib`; `git checkout master`; `git pull origin master`
 2. lokal die Änderungen generieren:
     `rm -rf ./data ; rm conf/wikidata.json ; sbt "runMain SpatialToSkos" ; cp conf/nwbib-spatial.ttl ../lobid-vocabs/nwbib/`
-   * ⚠ Voraussetzungen: Nutzung von Java 8 (siehe https://unix.stackexchange.com/a/749907, dann `$ sudo update-alternatives --config java`) und sbt ([Installation](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html#Ubuntu+and+other+Debian-based+distributions))
+   * ⚠ Voraussetzungen: Nutzung von Java 11 (`$ sudo apt install openjdk-11-jdk`, zum Wechseln `$ sudo update-alternatives --config java`) und sbt ([Installation](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html#Ubuntu+and+other+Debian-based+distributions))
 3. Begutachtung des diff im lokalen lobid-vocabs-Repo
 4. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
-5. Push der Änderungen in den `master`-Branch von lobid-Vocabs
-6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen bzw. `sol@quaoar1:~/git/nwbib$ rm -rf target/universal/stage/data/elasticsearch/ ; sh restart.sh nwbib`, warten auf `Listening for HTTP on /0.0.0.0:8000` im log: `tail -f target/universal/stage/logs/application.log`
+5. Push der Änderungen in den `master`-Branch von lobid-vocabs
+6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen bzw. `sol@quaoar11:~/git/nwbib$ rm -rf target/universal/stage/data/nodes/ ; sh restart.sh nwbib`, warten auf `Listening for HTTP on /0.0.0.0:8000` im log: `tail -f target/universal/stage/logs/application.log`
 7. Nach Deployment: Mail an Liste und Schließen des Tickets
