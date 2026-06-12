@@ -25,7 +25,6 @@ Momentan sind die Schritte 1. bis 3. umgesetzt. Die Benachrichtigung über Ände
 
 Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Begutachtung der Änderungen:
 
-1. Ticket öffnen ([#542](https://github.com/hbz/nwbib/issues/542))
 2. `cd lobid-vocabs`; `git checkout master`; `git pull origin master`
 2. `cd ../nwbib`; `git checkout master`; `git pull origin master`
 2. lokal die Änderungen generieren:
@@ -34,5 +33,5 @@ Hier der Prozess zur Aktualisierung der SKOS-Datei aus Wikidata inklusive Beguta
 3. Begutachtung des diff im lokalen lobid-vocabs-Repo
 4. Wenn nötig Anpassung in Wikidata & Re-Generierung und zurück zu 1.). Falls ok folgt
 5. Push der Änderungen in den `master`-Branch von lobid-vocabs
-6. Ticket in `Deploy`-Spalte ziehen und @fsteeg zuweisen bzw. `sol@quaoar11:~/git/nwbib$ rm -rf target/universal/stage/data/nodes/ ; sh restart.sh nwbib`, warten auf `Listening for HTTP on /0.0.0.0:8000` im log: `tail -f target/universal/stage/logs/application.log`
-7. Nach Deployment: Mail an Liste und Schließen des Tickets
+6. `sol@quaoar11:~/git/nwbib$ rm -rf target/universal/stage/data/nodes/ ; sh restart.sh nwbib`, warten auf `Listening for HTTP on /0.0.0.0:8000` im log: `tail -f target/universal/stage/logs/application.log`
+7. Nach Deployment: Mail an Liste
